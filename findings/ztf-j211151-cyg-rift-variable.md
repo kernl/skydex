@@ -137,7 +137,7 @@ known_check:
   - 'VizieR all-catalogue cone, 10" — 15 positional catalogues (2MASS, Gaia, PS1, TIC...), none variable-star'
   result: 'No variable-star classification or published period anywhere within 60". The only prior designation is the all-sky crossmatch set (Gaia DR3, TIC 1952907881, PS1, 2MASS).'
 
-reported_to: "not yet"
+reported_to: "AAVSO VSX (submitted 2026-12-13 as ZTF J211151.04+324408.5, pending moderation)"
 ---
 
 ## Evidence
@@ -191,4 +191,6 @@ ZTF DR23/DR24 bulk light curves: `https://irsa.ipac.caltech.edu/data/ZTF/lc_dr23
 
 ## Corrections
 
-None yet.
+- 2026-12-13: `reported_to` updated — the object was submitted to the AAVSO Variable
+  Star Index (VSX) as ZTF J211151.04+324408.5 (submission pending moderation; AUID to
+  follow on approval). No scientific content changed.
