@@ -1,0 +1,25 @@
+Model freeze receipt — BEFORE any DR24 download
+UTC: 2026-12-13T04:43:05Z
+Candidate: ZTF DR23 oid 689208400043574 (field 689 ccd08, r = 18.76, 1044 clean r epochs)
+Hold-out PASS (prereg, r band, split HMJD 59945): R2 = 0.3088 > 0.3, beats all 500
+random-period controls (max 0.0506), seed 42.
+
+Period status at freeze time — near-sidereal comb pair, stated in full:
+- Search-adopted period P1 = 0.1033448 d (9.67640 c/d). This was the coarse-grid
+  global LS peak of the search pipeline and is the INDEPENDENT g-band preference:
+  fine-refined g-band power 0.1035 at P1 vs 0.0860 at P2 (443 g epochs).
+- Strongest r-band fine-refined peak P2 = 0.1152930 d (8.67370 c/d), power 0.4388
+  vs 0.3212 at P1 (1044 r epochs). P1 and P2 differ by 1.00274 c/d (one sidereal
+  day): a classic nightly-sampling comb pair that in-band data cannot fully break.
+- Both 6-harmonic full-DR23 r-band models are frozen below; DR24-only epochs
+  (HMJD > 60611.4, different scheduling) adjudicate. The finding reports both
+  scores; the candidate is confirmed only if at least the stronger-predicting
+  model passes, with the period ambiguity stated.
+
+sha256 frozen model, adopted P1 = 0.1033448 d: 92a883039a68cbdd47038edfa39a308ae25583b9282a2df4b543715977261cfb
+sha256 frozen model, alias   P2 = 0.1152930 d: 5228025859208b4f1c25503d3f319cc7635300d335fd94dacc2f9151cb3035f4
+sha256 prereg (through amendment v4):        8a6e966256fe794ec760801615088c93fcffb0b3556efc213fd1b588cd569c8d
+
+DR24 test to follow: field 689 ccd08 zr q1-q4, epochs HMJD > 60611.4, offset-only
+prediction, 500 random-period controls seed 99, PASS = weighted R2 > 0.3 and above
+all controls. DR24 epochs play no role in selection.

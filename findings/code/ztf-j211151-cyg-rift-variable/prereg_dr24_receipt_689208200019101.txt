@@ -1,0 +1,21 @@
+Model freeze receipt (candidate 2) — BEFORE this candidate's DR24 epochs were extracted
+UTC: 2026-12-13T05:12:23Z
+Candidate: ZTF DR23 oid 689208200019101 (field 689 ccd08, r = 18.65, 1019 clean r epochs, 531 g)
+Hold-out PASS (prereg, r band, split HMJD 59945): R2 = 0.5919 > 0.3, beats all 500
+random-period controls (max 0.1672), seed 42. Training re-derivation gave P_b.
+
+Period status at freeze time — near-sidereal comb pair (differ by 1.0028 c/d):
+- Search-adopted P_a = 0.1684971 d (5.93480 c/d): coarse-grid global LS peak in BOTH r and g.
+- Strongest fine-refined peak P_b = 0.1441421 d (6.93760 c/d): r power 0.4038 vs 0.3229;
+  g power 0.3291 vs 0.2286. The hold-out prediction used P_b.
+- Both full-DR23 r-band 6-harmonic models frozen; DR24-only epochs (HMJD > 60611.4)
+  adjudicate. PASS/FAIL per prereg is decided on the adopted-period model,
+  with the alias reported alongside (amendment v4 clause 2).
+
+Note: the DR24 parquets (field 689 ccd08 zr q1-q4) were already downloaded for
+candidate 1's test (receipt 2026-12-13T04:43:05Z). No DR24 epoch for THIS
+candidate was extracted or examined before this freeze.
+
+sha256 frozen model, adopted P_a = 0.1684971 d: e5647b583979ea75c1c062bae24ac39a5b3ba700b28c177bf366f9f2660c8337
+sha256 frozen model, alias   P_b = 0.1441421 d: 02935f2578dfe6ea07c4ef5445c5f06b9dfc5950ccac8103e836c00da9c1f58a
+sha256 prereg (through amendment v4):        8a6e966256fe794ec760801615088c93fcffb0b3556efc213fd1b588cd569c8d
