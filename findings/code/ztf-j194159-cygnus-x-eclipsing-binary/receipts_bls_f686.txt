@@ -1,0 +1,21 @@
+Pre-registration receipts for the f686 BLS eclipsing-binary search and its blind DR24 test.
+
+1. Amendment v6 (BLS box search, calibration, gates, hold-out, blind DR24 rules)
+   and amendment v6.1 (freeze-before-download) are logged inside
+   prereg_holdout.md (shipped in this directory). Amendment v7 extended the
+   pre-registered search to fields 686 + 688 before any of their data was
+   downloaded. Amendments v8/v8.1 (episodic-dimmer claim class, used to refute
+   two f688 dipper candidates as per-exposure artifacts on 2026-12-14) are
+   also inside; sha256 of the file as shipped: 6fff5d854127f9b490bd023ac3b55bc8b15024754e0666dab86a90d9c0c9ec0d.
+2. The v7 receipt froze 8 f688 box models (sha256
+   241e28391443b983615c6ffceb7458ae5e8a95ea2de0a94a9acf288809bb0418) before the
+   f688 DR24 download. For f686: all 87 hold-out-passing candidate models were
+   frozen with per-model sha256 in bls_f686_dr24freeze.json (file sha256
+   f43585c629a296626d8c20c5561ea38f4ae781e1d1fedd1b22e4b862c97e93ae) BEFORE any f686 DR24 parquet was downloaded
+   (download completed 2026-12-14 with pyarrow verification of all 4 quadrants).
+   Frozen models for the two claimed objects are shipped in this directory as
+   frozen_<oid>.json with their sha256 values.
+3. Blind DR24 test rule (amendment v6 clause g, applied verbatim): DR24-only
+   epochs HMJD > 60611.4, offset-only prediction, PASS = weighted R2 > 0.15 AND
+   above all 500 random-period controls (seed 99), OR >= 3 never-seen in-box
+   epochs with in-box-minus-out depth >= 2 sigma.

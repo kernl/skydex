@@ -1,0 +1,560 @@
+{
+ "object": {
+  "ztf_name": "J194159.36+324022.8",
+  "oid": 686208100034350,
+  "ra": 295.497314453125,
+  "dec": 32.67300033569336,
+  "r_median": 17.962587356567383,
+  "n_r_epochs": 1013,
+  "n_r_dr23": 950,
+  "n_r_dr24_only": 63,
+  "n_g_epochs": 724
+ },
+ "adopted_half_period": 1.0349935187805583,
+ "orbital": {
+  "P_orb": 2.069992163555539,
+  "T0_primary_hmjd": 58198.60651749809,
+  "sigma_P_orb": 1.395127960770561e-05,
+  "n_primary_min": 24,
+  "n_secondary_min": 23,
+  "primary_depth": 0.17411231994628906,
+  "secondary_depth": 0.16910934448242188,
+  "rms_min_fit_d": 0.02413718121558286
+ },
+ "holdout": {
+  "r2": 0.3722716620952441,
+  "via": "r2",
+  "verdict": "PASS"
+ },
+ "blind_dr24": {
+  "r2": 0.49696412259736134,
+  "n_dr24": 64,
+  "n_inbox": 6,
+  "depth_sig": 11.77015384074895,
+  "via": "r2",
+  "verdict": "PASS",
+  "sha256": "93779e264fa0891995c7cbb7a0e85bf023f17938961f1c4e9fcb8ba196445555"
+ },
+ "forensics": {
+  "n_inbox": 69,
+  "n_dips": 48,
+  "dip_fraction": 0.6956521739130435,
+  "n_dip_nights": 47,
+  "n_isolated_dips": 46
+ },
+ "g_band": {
+  "counterpart_sep": 0.0924790942402728,
+  "n_dip_epochs_with_g": 34,
+  "median_g_devsig_at_dips": 3.8480908790893795,
+  "max_g_devsig_at_dips": 9.294784907712565,
+  "median_g_devsig_controls": 2.7898231532163544
+ },
+ "fold2P": {
+  "primary": 25,
+  "secondary": 23
+ },
+ "catalogs_fast": {
+  "oid": 686208100034350,
+  "ra": 295.497314453125,
+  "dec": 32.67300033569336,
+  "P": 1.0349935187805583,
+  "vsx": [],
+  "simbad": [],
+  "gaia_dr3": [
+   {
+    "source_id": "2034870778050101760",
+    "ra": "295.4974535084185",
+    "dec": "32.67099265926341",
+    "phot_g_mean_mag": "20.309029",
+    "bp_rp": "1.1046906",
+    "parallax": "-0.9107810160731983",
+    "ruwe": "0.94434637",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870778068998016",
+    "ra": "295.49860432742616",
+    "dec": "32.67371018824488",
+    "phot_g_mean_mag": "20.476124",
+    "bp_rp": "",
+    "parallax": "",
+    "ruwe": "",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870778045459840",
+    "ra": "295.4979315019721",
+    "dec": "32.67277274720213",
+    "phot_g_mean_mag": "20.41768",
+    "bp_rp": "",
+    "parallax": "1.4413355588690302",
+    "ruwe": "1.0509048",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870778045459584",
+    "ra": "295.4972829054927",
+    "dec": "32.67301131072043",
+    "phot_g_mean_mag": "18.30703",
+    "bp_rp": "1.1984024",
+    "parallax": "0.8896300197170479",
+    "ruwe": "1.8362188",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870778068998528",
+    "ra": "295.4975257017147",
+    "dec": "32.67270694258681",
+    "phot_g_mean_mag": "19.951895",
+    "bp_rp": "",
+    "parallax": "0.1689076945549408",
+    "ruwe": "0.9951714",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870979916389376",
+    "ra": "295.4943053161092",
+    "dec": "32.67260608457071",
+    "phot_g_mean_mag": "20.548534",
+    "bp_rp": "1.5514755",
+    "parallax": "1.255390875629202",
+    "ruwe": "1.0299865",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870778045458176",
+    "ra": "295.49888881223893",
+    "dec": "32.6738408000076",
+    "phot_g_mean_mag": "19.128412",
+    "bp_rp": "1.3713131",
+    "parallax": "1.1857730803257722",
+    "ruwe": "1.4465333",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870984210909824",
+    "ra": "295.49660676590537",
+    "dec": "32.67511502393927",
+    "phot_g_mean_mag": "20.893055",
+    "bp_rp": "1.1128025",
+    "parallax": "",
+    "ruwe": "",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870773736286464",
+    "ra": "295.4968322381629",
+    "dec": "32.67034889341029",
+    "phot_g_mean_mag": "19.099043",
+    "bp_rp": "1.3096943",
+    "parallax": "0.45145566820232513",
+    "ruwe": "1.0721377",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870984211810688",
+    "ra": "295.49514591693327",
+    "dec": "32.67190870953889",
+    "phot_g_mean_mag": "21.175188",
+    "bp_rp": "",
+    "parallax": "",
+    "ruwe": "",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   }
+  ],
+  "gaia_nearest": {
+   "sep_as": 0.1034432599279333,
+   "G": "18.30703",
+   "bp_rp": "1.1984024",
+   "plx": "0.8896300197170479",
+   "ruwe": "1.8362188",
+   "varflag": "NOT_AVAILABLE",
+   "source_id": "2034870778045459584"
+  },
+  "gaia_dr4_vari": {
+   "vari_summary": [
+    {
+     "source_id": "2034870778045459840",
+     "in_vari_eclipsing_binary": "false",
+     "in_vari_rrlyrae": "false",
+     "in_vari_cepheid": "false",
+     "in_vari_long_period_variable": "false",
+     "in_vari_rotation_modulation": "false",
+     "in_vari_short_timescale": "false",
+     "in_vari_planetary_transit": "false",
+     "in_vari_flaring_star": "false",
+     "in_vari_yso": "false",
+     "in_vari_agn": "false",
+     "in_vari_microlensing": "false",
+     "in_vari_pms_oscillator": "false",
+     "in_vari_unsupervised": "false",
+     "in_vari_compact_companion": "false"
+    },
+    {
+     "source_id": "2034870778045458176",
+     "in_vari_eclipsing_binary": "false",
+     "in_vari_rrlyrae": "false",
+     "in_vari_cepheid": "false",
+     "in_vari_long_period_variable": "false",
+     "in_vari_rotation_modulation": "false",
+     "in_vari_short_timescale": "false",
+     "in_vari_planetary_transit": "false",
+     "in_vari_flaring_star": "false",
+     "in_vari_yso": "false",
+     "in_vari_agn": "false",
+     "in_vari_microlensing": "false",
+     "in_vari_pms_oscillator": "false",
+     "in_vari_unsupervised": "false",
+     "in_vari_compact_companion": "false"
+    },
+    {
+     "source_id": "2034870778045458432",
+     "in_vari_eclipsing_binary": "false",
+     "in_vari_rrlyrae": "false",
+     "in_vari_cepheid": "false",
+     "in_vari_long_period_variable": "false",
+     "in_vari_rotation_modulation": "false",
+     "in_vari_short_timescale": "false",
+     "in_vari_planetary_transit": "false",
+     "in_vari_flaring_star": "false",
+     "in_vari_yso": "false",
+     "in_vari_agn": "false",
+     "in_vari_microlensing": "false",
+     "in_vari_pms_oscillator": "false",
+     "in_vari_unsupervised": "false",
+     "in_vari_compact_companion": "false"
+    },
+    {
+     "source_id": "2034870984210909824",
+     "in_vari_eclipsing_binary": "false",
+     "in_vari_rrlyrae": "false",
+     "in_vari_cepheid": "false",
+     "in_vari_long_period_variable": "false",
+     "in_vari_rotation_modulation": "false",
+     "in_vari_short_timescale": "false",
+     "in_vari_planetary_transit": "false",
+     "in_vari_flaring_star": "false",
+     "in_vari_yso": "false",
+     "in_vari_agn": "false",
+     "in_vari_microlensing": "false",
+     "in_vari_pms_oscillator": "false",
+     "in_vari_unsupervised": "false",
+     "in_vari_compact_companion": "false"
+    }
+   ],
+   "vari_classifier_result": "ERROR https://gea.esac.esa.int/tap-server/tap/sync failed: HTTP Error 400: 400"
+  },
+  "alerce": [],
+  "vizier_catalogs": [],
+  "vizier_rows": {},
+  "known": false,
+  "known_why": []
+ },
+ "catalogs_full_cone": {
+  "oid": 686208100034350,
+  "ra": 295.497314453125,
+  "dec": 32.67300033569336,
+  "P": 1.0349935187805583,
+  "vsx": [],
+  "simbad": [],
+  "gaia_dr3": [
+   {
+    "source_id": "2034870773736286464",
+    "ra": "295.4968322381629",
+    "dec": "32.67034889341029",
+    "phot_g_mean_mag": "19.099043",
+    "bp_rp": "1.3096943",
+    "parallax": "0.45145566820232513",
+    "ruwe": "1.0721377",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870984211810688",
+    "ra": "295.49514591693327",
+    "dec": "32.67190870953889",
+    "phot_g_mean_mag": "21.175188",
+    "bp_rp": "",
+    "parallax": "",
+    "ruwe": "",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870778050101760",
+    "ra": "295.4974535084185",
+    "dec": "32.67099265926341",
+    "phot_g_mean_mag": "20.309029",
+    "bp_rp": "1.1046906",
+    "parallax": "-0.9107810160731983",
+    "ruwe": "0.94434637",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870778068998016",
+    "ra": "295.49860432742616",
+    "dec": "32.67371018824488",
+    "phot_g_mean_mag": "20.476124",
+    "bp_rp": "",
+    "parallax": "",
+    "ruwe": "",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870778045459584",
+    "ra": "295.4972829054927",
+    "dec": "32.67301131072043",
+    "phot_g_mean_mag": "18.30703",
+    "bp_rp": "1.1984024",
+    "parallax": "0.8896300197170479",
+    "ruwe": "1.8362188",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870984210909824",
+    "ra": "295.49660676590537",
+    "dec": "32.67511502393927",
+    "phot_g_mean_mag": "20.893055",
+    "bp_rp": "1.1128025",
+    "parallax": "",
+    "ruwe": "",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870778045458176",
+    "ra": "295.49888881223893",
+    "dec": "32.6738408000076",
+    "phot_g_mean_mag": "19.128412",
+    "bp_rp": "1.3713131",
+    "parallax": "1.1857730803257722",
+    "ruwe": "1.4465333",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870778045459840",
+    "ra": "295.4979315019721",
+    "dec": "32.67277274720213",
+    "phot_g_mean_mag": "20.41768",
+    "bp_rp": "",
+    "parallax": "1.4413355588690302",
+    "ruwe": "1.0509048",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870778068998528",
+    "ra": "295.4975257017147",
+    "dec": "32.67270694258681",
+    "phot_g_mean_mag": "19.951895",
+    "bp_rp": "",
+    "parallax": "0.1689076945549408",
+    "ruwe": "0.9951714",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   },
+   {
+    "source_id": "2034870979916389376",
+    "ra": "295.4943053161092",
+    "dec": "32.67260608457071",
+    "phot_g_mean_mag": "20.548534",
+    "bp_rp": "1.5514755",
+    "parallax": "1.255390875629202",
+    "ruwe": "1.0299865",
+    "phot_variable_flag": "NOT_AVAILABLE"
+   }
+  ],
+  "gaia_nearest": {
+   "sep_as": 0.1034432599279333,
+   "G": "18.30703",
+   "bp_rp": "1.1984024",
+   "plx": "0.8896300197170479",
+   "ruwe": "1.8362188",
+   "varflag": "NOT_AVAILABLE",
+   "source_id": "2034870778045459584"
+  },
+  "gaia_dr4_vari": {
+   "vari_summary": [
+    {
+     "source_id": "2034870778045458176",
+     "in_vari_eclipsing_binary": "false",
+     "in_vari_rrlyrae": "false",
+     "in_vari_cepheid": "false",
+     "in_vari_long_period_variable": "false",
+     "in_vari_rotation_modulation": "false",
+     "in_vari_short_timescale": "false",
+     "in_vari_planetary_transit": "false",
+     "in_vari_flaring_star": "false",
+     "in_vari_yso": "false",
+     "in_vari_agn": "false",
+     "in_vari_microlensing": "false",
+     "in_vari_pms_oscillator": "false",
+     "in_vari_unsupervised": "false",
+     "in_vari_compact_companion": "false"
+    },
+    {
+     "source_id": "2034870778045459840",
+     "in_vari_eclipsing_binary": "false",
+     "in_vari_rrlyrae": "false",
+     "in_vari_cepheid": "false",
+     "in_vari_long_period_variable": "false",
+     "in_vari_rotation_modulation": "false",
+     "in_vari_short_timescale": "false",
+     "in_vari_planetary_transit": "false",
+     "in_vari_flaring_star": "false",
+     "in_vari_yso": "false",
+     "in_vari_agn": "false",
+     "in_vari_microlensing": "false",
+     "in_vari_pms_oscillator": "false",
+     "in_vari_unsupervised": "false",
+     "in_vari_compact_companion": "false"
+    },
+    {
+     "source_id": "2034870778045458432",
+     "in_vari_eclipsing_binary": "false",
+     "in_vari_rrlyrae": "false",
+     "in_vari_cepheid": "false",
+     "in_vari_long_period_variable": "false",
+     "in_vari_rotation_modulation": "false",
+     "in_vari_short_timescale": "false",
+     "in_vari_planetary_transit": "false",
+     "in_vari_flaring_star": "false",
+     "in_vari_yso": "false",
+     "in_vari_agn": "false",
+     "in_vari_microlensing": "false",
+     "in_vari_pms_oscillator": "false",
+     "in_vari_unsupervised": "false",
+     "in_vari_compact_companion": "false"
+    },
+    {
+     "source_id": "2034870984210909824",
+     "in_vari_eclipsing_binary": "false",
+     "in_vari_rrlyrae": "false",
+     "in_vari_cepheid": "false",
+     "in_vari_long_period_variable": "false",
+     "in_vari_rotation_modulation": "false",
+     "in_vari_short_timescale": "false",
+     "in_vari_planetary_transit": "false",
+     "in_vari_flaring_star": "false",
+     "in_vari_yso": "false",
+     "in_vari_agn": "false",
+     "in_vari_microlensing": "false",
+     "in_vari_pms_oscillator": "false",
+     "in_vari_unsupervised": "false",
+     "in_vari_compact_companion": "false"
+    }
+   ],
+   "vari_classifier_result": "ERROR https://gea.esac.esa.int/tap-server/tap/sync failed: HTTP Error 400: 400"
+  },
+  "alerce": [],
+  "vizier_catalogs": [
+   "I/243/out",
+   "I/252/out",
+   "I/284/out",
+   "I/297/out",
+   "I/305/out",
+   "I/317/sample",
+   "I/319/xpm",
+   "I/347/gaia2dis",
+   "I/352/gedr3dis",
+   "I/355/gaiadr3",
+   "II/246/out",
+   "II/328/allwise",
+   "II/381/hlsp_ps1_tm",
+   "II/389/ps1_dr2",
+   "IV/39/tic82",
+   "J/A+A/648/A44/tabled1",
+   "VI/42/out"
+  ],
+  "vizier_rows": {
+   "I/243/out": [
+    "1200-12904062\t295.497073\t+32.670367\t \t \t20.2\t19.1\t1951.514",
+    "1200-12904293\t295.497689\t+32.672962\t \t \t18.9\t17.8\t1951.514",
+    "1200-12904616\t295.498462\t+32.673448\t \t \t18.8\t18.1\t1951.514"
+   ],
+   "I/252/out": [
+    "1200-12744679\t295.497003\t+32.670492\t \t \t19.4\t18.9\t1951.514",
+    "1200-12744899\t295.497598\t+32.673087\t \t \t18.3\t17.8\t1951.514",
+    "1200-12745222\t295.498367\t+32.673573\t \t \t18.3\t18.1\t1951.514"
+   ],
+   "I/284/out": [
+    "1226-0471435\t295.496939\t+32.670520\t110\t 93\t1974.7\t    0\t    0\t5\t19.50\t18.54\t18.94\t19.49\t18.51",
+    "1226-0471439\t295.497075\t+32.670695\t185\t319\t1992.4\t    0\t    0\t2\t     \t     \t     \t18.07\t18.58",
+    "1226-0471447\t295.497573\t+32.673123\t 73\t 62\t1975.9\t    0\t    0\t5\t18.91\t17.53\t17.62\t17.60\t17.06"
+   ],
+   "I/297/out": [
+    "1226-0477284\t295.4969389\t+32.6705194\t..\tB\t    0.0\t  0.0\t     0.0\t  0.0\t18.940\tB\t      \t \t19.490\tB\t      \t      \t      \t",
+    "1226-0477288\t295.4970750\t+32.6706944\t..\tB\t    0.0\t  0.0\t     0.0\t  0.0\t      \t \t      \t \t18.070\tB\t      \t      \t      \t",
+    "1226-0477296\t295.4975722\t+32.6731222\tYM\tB\t    0.0\t  0.0\t     0.0\t  0.0\t17.620\tB\t17.210\tY\t17.600\tB\t16.379\t15.250\t15.675\t"
+   ],
+   "I/305/out": [
+    "N2GS156754\t295.498853\t+32.673795\t1992.664\t18.71\t19.78\t     \t     \t3\t    2.12\t 0.10",
+    "N2GS156582\t295.496808\t+32.670433\t1992.664\t19.19\t19.85\t     \t     \t3\t    2.20\t 0.34",
+    "N2GS094212\t295.497408\t+32.673013\t1992.664\t17.74\t18.46\t     \t16.69\t3\t    2.61\t 0.11"
+   ],
+   "I/317/sample": [
+    "295.496884\t+32.670472\t   -4.7\t   -3.7\t      \t      \t19.50\t18.94\t18.54\t19.49\t18.51\t 5\t 0",
+    "295.497540\t+32.673096\t   -5.7\t    1.6\t16.379\t15.675\t18.91\t17.62\t17.53\t17.60\t17.06\t 6\t 0",
+    "295.498530\t+32.673666\t   12.1\t    0.1\t      \t      \t18.71\t18.14\t17.61\t18.46\t17.87\t 5\t 0"
+   ],
+   "I/319/xpm": [
+    "XPM 245-0557758\t295.497579\t+32.673131\t    -2.45\t     2.25\t    -1.46\t     2.02\t17.735\t18.458\t      \t16.692\t16.379\t 0.110\t15.250\t      \t15.675\t 0.244\t 240817561\t1"
+   ],
+   "I/347/gaia2dis": [
+    "2034870773736286464\t295.49683273041\t+32.67034968648\t 1737.960127459339901\t  996.146454431093957\t 5186.094885431770308\t2503.74598512626\t1\t1",
+    "2034870778045458176\t295.49888919664\t+32.67384178201\t 3536.454298101709810\t 1576.246440473870052\t 8039.194588739689607\t2503.90171884641\t1\t1",
+    "2034870778045459584\t295.49728331426\t+32.67301205222\t 1035.189250762749907\t  797.873475316662052\t 1472.952312431800010\t2503.89495213752\t1\t1"
+   ],
+   "I/352/gedr3dis": [
+    "2034870773736286464\t295.49683223816\t+32.67034889341\t  3522.45483000\t 2285.33252000\t 5287.95020000\t  4657.08008000\t 3772.70215000\t 6213.78320000\t10033",
+    "2034870778045458176\t295.49888881224\t+32.67384080001\t  1283.96216000\t  908.23522900\t 2112.50342000\t  3775.15161000\t 3057.16870000\t 4893.52441000\t10033",
+    "2034870778045459584\t295.49728290549\t+32.67301131072\t  2014.41064000\t 1362.47327000\t 2661.88867000\t  3282.15503000\t 2791.34058000\t 3765.52148000\t10033"
+   ],
+   "I/355/gaiadr3": [
+    "295.49683223816\t+32.67034889341\t2034870773736286464\t 0.1400\t 0.1758\t   0.4515\t 0.2035\t    6.223\t   -3.110\t 0.196\t   -5.391\t 0.253\t  1.072\t       431.84673\t 8.94",
+    "295.49888881224\t+32.67384080001\t2034870778045458176\t 0.2001\t 0.2495\t   1.1858\t 0.2945\t    8.289\t   -2.349\t 0.273\t   -7.949\t 0.360\t  1.447\t       420.32175\t 1.33",
+    "295.49728290549\t+32.67301131072\t2034870778045459584\t 0.1456\t 0.1784\t   0.8896\t 0.2058\t    4.130\t   -1.866\t 0.193\t   -3.685\t 0.250\t  1.836\t       895.64213\t 4.05"
+   ],
+   "II/246/out": [
+    "295.497564\t+32.673126\t19415941+3240232 \t16.379\t 0.110\t15.250\t      \t15.675\t 0.244\tBUD\t202\t101\tc0c\t0\t0"
+   ],
+   "II/328/allwise": [
+    "J194159.07+324015.0\t295.4961565\t+32.6708593\tIm\t16.502\t 0.079\t17.207\t      \t12.464\t      \t 9.044\t      \t      \t      \t      \t      \t      \t      \tdHO0\t0\t0nnn\t   "
+   ],
+   "II/381/hlsp_ps1_tm": [
+    "147202954967985084\t295.49683385\t+32.67035285\t 0.87410414000",
+    "147202954973168201\t295.49728511\t+32.67300689\t 0.08832142500",
+    "147202954974595814\t295.49745284\t+32.67099369\t 0.63302680000"
+   ],
+   "II/389/ps1_dr2": [
+    "147202954973168201\t295.49731116196\t+32.67300459202\t 512024576\t 61\t      0.00113941221\t     0.00113941075\t55877.275500949\t 5\t 56\t 18.7612\t 0.0205\t18.6491\t 0.0161",
+    "147202954974595814\t295.49745355926\t+32.67099766902\t 436527104\t 52\t      0.00714659382\t     0.00714659382\t55750.819440138\t 5\t 34\t 21.1150\t 0.0347\t21.3930\t 0.0341",
+    "147202954989519240\t295.49883104252\t+32.67380566958\t 436527104\t 52\t      0.00218529894\t     0.00218529894\t55871.010093591\t 5\t 48\t 19.6908\t 0.0146\t19.6818\t 0.0205"
+   ],
+   "IV/39/tic82": [
+    "  504101395\t295.49793194324\t+32.67277337808\t            \t          \t                 \t2034870778045459840\tSTAR    \ttmgaia2    \t         \t       \t         \t     ",
+    "   71190045\t295.49738906461\t+32.67303509185\t            \t          \t19415941+3240232 \t2034870778045459584\tSTAR    \ttmgaia2    \t  -20.675\t  2.311\t   -5.351\t 2.31",
+    " 1871008117\t295.49860353350\t+32.67371391346\t            \t          \t                 \t2034870778068998016\tSTAR    \tgaia2      \t         \t       \t         \t     "
+   ],
+   "VI/42/out": [
+    "294.2990\t+32.3799\tCyg"
+   ],
+   "J/A+A/648/A44/tabled1": [
+    "2034870778045459584\t0\t0\t067.4280838725\t+04.7180974000\t    1.0153\t 0.2183\t 269\t 9.2314e+02\t 4.9605e+00\t18.275192\t 30\t 5.1632e+02\t 1.3326e+01\t18.569096\t 28\t 8.988"
+   ]
+  },
+  "known": false,
+  "known_why": []
+ },
+ "funnel_audit": {
+  "searched": 244910,
+  "stage1_gate": 8942,
+  "stage2_ok": 906,
+  "catalog_known": 512,
+  "catalog_unknown": 394,
+  "comb_parked": 162,
+  "unknown_noncomb": 232,
+  "vsx_eb_controls": 63,
+  "holdout_pass_candidates": 87,
+  "holdout_pass_controls": 44,
+  "dr24_pass": 21,
+  "dr24_fail": 66,
+  "forensics_killed": 19,
+  "claims": 2
+ }
+}
