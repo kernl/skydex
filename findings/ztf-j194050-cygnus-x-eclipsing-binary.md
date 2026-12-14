@@ -21,6 +21,7 @@ identifiers:
 - ZTF DR23/DR24 objectid 686208400008307 (field 686, CCD 08)
 - Gaia DR3 2033344827720359296 (catalogue match, G = 20.78)
 - Gaia DR3 2033344823397622912 (nearest source at 0.11 arcsec, G = 18.80, RUWE 3.38 — likely the variable, blended pair)
+- Gaia DR4 2033344827739154944 (DR4 id of the 0.11 arcsec counterpart; the DR3 id has no same-number record in DR4 — probable crossmatch 4.9 mas, delta-G 0.15)
 - ALeRCE ZTF18absnnbj (unclassified)
 - ALeRCE ZTF21aaztpwq (unclassified)
 - ALeRCE ZTF22abodaai (unclassified)
@@ -50,7 +51,7 @@ summary_rows:
   dim: "8,942 stage-1 → 906 gated → 512 known / 394 unknown → 232 non-comb → 87 hold-out → 21 blind-DR24 → 2 forensics survivors"
 - label: catalogs
   value: "0 variability entries"
-  dim: "VSX (60\"), SIMBAD, Gaia DR3/DR4 vari flags, ALeRCE, VizieR all-catalogue cone — no variable classification or period"
+  dim: "VSX (60\"), SIMBAD, ALeRCE, VizieR all-catalogue cone clean; Gaia DR4 flags the counterpart VARIABLE (unclassified, no period published)"
 
 viewer_data:
   export_pill: "P_orb = 3.1158 d · two 0.34-mag minima · blind-confirmed on 2024-25 ZTF · r = 18.5"
@@ -114,10 +115,11 @@ known_check:
   sources:
   - 'VSX via VizieR B/vsx/vsx, 20" and 60" cones — 0 rows'
   - "SIMBAD TAP 20 arcsec cone — plain star TYC 2660-2144-1 at ~12 arcsec, no variability type"
-  - 'Gaia DR3 phot_variable_flag + DR4 vari tables — NOT_AVAILABLE / all false'
+  - 'Gaia DR3 phot_variable_flag — NOT_AVAILABLE'
+  - 'Gaia DR4: phot_variable_flag = VARIABLE for 2033344827739154944 (the 0.11 arcsec counterpart); in vari_summary (11 G epochs, range 0.273 mag) and vari_classifier_result (best class empty); NOT in vari_unsupervised, vari_eclipsing_binary, or vari_rotation_modulation; no period published'
   - "ALeRCE broker — ZTF18absnnbj, ZTF21aaztpwq, ZTF22abodaai, ZTF19abrcbjd (no class or period assigned)"
   - 'VizieR all-catalogue cone, 10" — positional catalogues only, none variable-star'
-  result: 'No variable-star classification or published period in any checked catalogue. The only prior designations are all-sky crossmatch entries (Gaia DR3, PS1/2MASS via the cone, and the unclassified ALeRCE alert objects).'
+  result: 'No period or eclipsing/variability classification published in any checked catalogue (VSX, SIMBAD, the Chen et al. 2020 ZTF catalog, ALeRCE, the VizieR cone all empty; Gaia DR4 publishes no class or period). Gaia DR4 DOES flag the counterpart as variable (unclassified) — the variability itself is prior knowledge; what is new here is the period, the secondary minimum, and the eclipsing-binary classification.'
 
 reported_to: "not yet"
 ---
@@ -143,7 +145,7 @@ reported_to: "not yet"
 - Minima depths (r, per-night medians): primary 0.338 mag, secondary 0.283 mag; minima observed on 19 + 21 distinct nights.
 - Blind tests: hold-out R² = 0.589 (r2 branch); DR24 R² = 0.271 on 60 epochs (inbox branch), 5 of them in-box.
 - g band: 645 clean epochs; dips confirmed as above.
-- Gaia DR3: two sources within 0.11 arcsec: the catalogue match (G = 20.78) and the nearest source at 0.11 arcsec (G = 18.80, BP-RP = 1.61, parallax 1.23 mas insignificant, **RUWE 3.38**). The r = 18.5 variable is almost certainly the brighter of the pair; the sub-arcsec blend is noted in the depths' interpretation.
+- Gaia DR4 2033344827739154944 (probable counterpart of DR3 2033344823397622912; 4.9 mas apart in the DR3-DR4 crossmatch, delta-G 0.15), 0.11 arcsec from the ZTF position: G = 18.65, RUWE 2.92. It is the dominant source in the ZTF aperture (87.6% of the blended flux at 2.5 arcsec FWHM) and Gaia DR4 flags it VARIABLE (11 G epochs spanning 0.273 mag, unclassified). Its single Gaia epoch that falls in the primary-eclipse window is +0.145 mag fainter (13 sigma) — independent support for the eclipse at the published ephemeris. The bright neighbour 4.61 arcsec away (G = 18.28) contributes only ~0.01% of the aperture flux (its complete disappearance would produce no measurable dip) and shows no dimming at this ephemeris in Gaia data — the neighbour-contamination hypothesis is excluded.
 
 ## Inferred
 
@@ -153,7 +155,7 @@ reported_to: "not yet"
 
 ## Confidence
 
-That the object shows two recurring minima at P_orb = 3.11583 d in both r and g: **high** — computed (frozen-model blind prediction on never-seen 2024-25 data above all 500 random controls; 43/50 in-box epoch dip fraction across 40 nights; g-band confirmation at dips with quiet controls). That it is unpublished: **high** — a judgment based on empty VSX/SIMBAD/Gaia-vari/ALeRCE/VizieR-cone checks; the residual risk is an obscure publication not indexed by these services. That P_orb is 2 × P_ref rather than P_ref: **high** — the dip phases form two antipodal clusters at the 2P fold; a single-minimum system would show one. The subtype (EW vs EA): **low**, a judgment call pending spectroscopy.
+That the object shows two recurring minima at P_orb = 3.11583 d in both r and g: **high** — computed (frozen-model blind prediction on never-seen 2024-25 data above all 500 random controls; 43/50 in-box epoch dip fraction across 40 nights; g-band confirmation at dips with quiet controls; margins: the DR24 R2 = 0.271 does not beat the strongest random-period control (max 0.335 over 500), so the pass rests on the pre-registered in-box branch — 5 in-box epochs at 9.0 sigma — and on the independent Gaia epoch catch). That the period and eclipsing classification are unpublished: **high** — a judgment based on empty VSX/SIMBAD/Gaia-vari/ALeRCE/VizieR-cone checks; the residual risk is an obscure publication not indexed by these services. That P_orb is 2 × P_ref rather than P_ref: **high** — the dip phases form two antipodal clusters at the 2P fold; a single-minimum system would show one. The subtype (EW vs EA): **low**, a judgment call pending spectroscopy.
 
 ## Left out
 
@@ -174,4 +176,4 @@ That the object shows two recurring minima at P_orb = 3.11583 d in both r and g:
 
 ## Corrections
 
-None yet.
+- 2026-12-15: re-verification against Gaia DR4 (vari_summary, vari_classifier_result, dr3_neighbourhood) corrected this entry: the 0.11 arcsec counterpart is flagged VARIABLE in DR4 (unclassified, no period — the earlier check missed it because the DR4 classifier query had failed), and it carries a new DR4 source id (2033344827739154944). known_check and the Gaia bullets were rewritten; the claim is now scoped to the period + eclipsing classification (the bare variability is DR4 prior). Also documented: the DR24 R2 margin vs the 500-control maximum (0.271 vs 0.335; the pass criterion is the in-box depth at 9 sigma), verified under additional random seeds.

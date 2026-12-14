@@ -19,8 +19,10 @@ coords:
 identifiers:
 - ZTF J194159.36+324022.8
 - ZTF DR23/DR24 objectid 686208100034350 (field 686, CCD 08)
-- Gaia DR3 2034870778050101760 (catalogue match, G = 20.31)
-- Gaia DR3 2034870778045459584 (nearest source at 0.10 arcsec, G = 18.31, RUWE 1.84 — likely the variable, blended pair)
+- Gaia DR3 2034870778050101760 (DR3 catalogue match, G = 20.31; NON_VARIABLE in DR4)
+- Gaia DR4 2034870778077564419 (0.11 arcsec, G = 20.72) — the DR4 source at the position; NOT a probable counterpart of the DR3 source below
+- Gaia DR4 2034870778068998528 (1.24 arcsec, G = 19.98) and Gaia DR4 2034870778045459840 (2.04 arcsec, G = 20.46, POSSIBLE)
+- Gaia DR3 2034870778045459584 (0.10 arcsec, G = 18.31, RUWE 1.84) — DR3 detection with NO probable DR4 counterpart (DR4 neighbourhood: 194 mas from the DR4 source, delta-G = 2.41, probable = false); its status is unresolved
 
 images:
   cutout: null
@@ -46,7 +48,7 @@ summary_rows:
   dim: "8,942 stage-1 → 906 gated → 512 known / 394 unknown → 232 non-comb → 87 hold-out → 21 blind-DR24 → 2 forensics survivors"
 - label: catalogs
   value: "0 variability entries"
-  dim: "VSX (60\"), SIMBAD, Gaia DR3/DR4 vari flags, ALeRCE, VizieR all-catalogue cone — no variable classification or period"
+  dim: "VSX (60\"), SIMBAD, ALeRCE, VizieR all-catalogue cone, Gaia DR4 class/period for every source within 2 arcsec — no variable classification or period at this position"
 
 viewer_data:
   export_pill: "P_orb = 2.0700 d · two 0.17-mag minima · blind-confirmed on 2024-25 ZTF · r = 18.0"
@@ -110,10 +112,10 @@ known_check:
   sources:
   - 'VSX via VizieR B/vsx/vsx, 20" and 60" cones — 0 rows'
   - "SIMBAD TAP 20 arcsec cone — no object"
-  - 'Gaia DR3 phot_variable_flag + DR4 vari tables — NOT_AVAILABLE / all false'
+  - 'Gaia DR4: no variability classification, period, or unsupervised/EB/rotation entry for any source within 2 arcsec (the 0.11 arcsec source is not even in vari_summary); the VARIABLE-flagged DR4 sources at 4.91 and 7.91 arcsec are different stars varying at other periods (refuted at this ephemeris)'
   - "ALeRCE broker — no detections"
   - 'VizieR all-catalogue cone, 10" — positional catalogues only, none variable-star'
-  result: 'No variable-star classification or published period in any checked catalogue. The only prior designations are all-sky crossmatch entries (Gaia DR3, PS1/2MASS via the cone, and the unclassified ALeRCE alert objects).'
+  result: 'No period or classification published for the eclipsing knot at this position (VSX, SIMBAD, ALeRCE, the VizieR cone all empty; no Gaia DR4 class, period, or unsupervised flag for any of the sub-2-arcsec sources). The only prior designations are all-sky crossmatch entries (Gaia DR3/DR4, PS1/2MASS via the cone, and the unclassified ALeRCE alert objects).'
 
 reported_to: "not yet"
 ---
@@ -139,12 +141,12 @@ reported_to: "not yet"
 - Minima depths (r, per-night medians): primary 0.174 mag, secondary 0.169 mag; minima observed on 24 + 23 distinct nights.
 - Blind tests: hold-out R² = 0.372 (r2 branch); DR24 R² = 0.497 on 64 epochs (r2 branch), 6 of them in-box.
 - g band: 724 clean epochs; dips confirmed as above.
-- Gaia DR3: two sources within 0.11 arcsec: the catalogue match (G = 20.31) and the nearest source at 0.10 arcsec (G = 18.31, BP-RP = 1.20, parallax 0.89 mas insignificant, **RUWE 1.84**). The r = 18.0 variable is almost certainly the brighter of the pair; the sub-arcsec blend is noted in the depths' interpretation.
+- Gaia: the ZTF position is a sub-2-arcsec knot of three DR4 sources (0.11 arcsec, G = 20.72; 1.24 arcsec, G = 19.98; 2.04 arcsec, G = 20.46 — POSSIBLE). The DR3 G = 18.31 detection at 0.10 arcsec (RUWE 1.84), which DR3 alone suggested was the bright pair member, has NO probable DR4 counterpart — whether it is real or a DR3 blend artifact is undetermined. Flux budget at 2.5 arcsec FWHM: the three DR4 knot members together hold only ~17% of the blended ZTF aperture flux (each would give at most 0.09 mag if it vanished entirely), so the observed 0.17-mag dips require the dominant (r ~ 18) component of the blend; the true eclipse depth is therefore ~0.25 mag. Which physical star eclipses is UNRESOLVED at ZTF/Gaia-DR4-photometry resolution; the 2.04 arcsec member shows a marginal Gaia dimming at this period (z = 2.2 at the primary window, 3.7 with both minima folded).
 
 ## Inferred
 
 - Two antipodal minima at a common period over 6 seasons, with the g band dimming in phase, is an eclipsing binary; the primary/secondary depth ratio (1.03) argues for a contact or near-contact configuration (EW-like), or two nearly identical stars. Classification from ZTF photometry alone is provisional.
-- The 0.1" Gaia pair with elevated RUWE is independently consistent with an unresolved binary, and means the quoted depths are dilution lower limits (third light in the ZTF aperture raises the true eclipse depths).
+- The DR3 0.1-arcsec pair reading is not confirmed by DR4 (the G = 18.31 detection has no probable DR4 counterpart); the quoted depths are dilution lower limits of the dominant knot component — the true primary depth is ~0.25 mag. The elevated RUWE of the DR3 detection hints at binarity but its DR4 status is unresolved.
 - No distance is claimed (parallax insignificant); the field is the Cygnus X complex (b ≈ +5°).
 
 ## Confidence
@@ -160,7 +162,7 @@ That the object shows two recurring minima at P_orb = 2.06999 d in both r and g:
 
 ## Open questions
 
-- Spectroscopy (radial velocities, mass ratio) would type the system and resolve the 0.1" Gaia pair; higher-spatial-resolution photometry would lift the blend dilution.
+- Higher-spatial-resolution photometry or astrometry (future Gaia releases, space-based imaging, or AO) is needed to identify WHICH knot member eclipses: the DR4 sources at 0.11/1.24/2.04 arcsec and the unmatched DR3 G = 18.31 detection all remain candidates. Spectroscopy would type the system and lift the blend dilution (true depth ~0.25 mag).
 - Whether the small primary/secondary depth difference is real (eccentricity/unequal stars) or blend noise — more DR25 epochs will tell.
 - The f686 LS (sinusoid) funnel is still processing this field's 8,763 periodic candidates; any additional survivors will be reported separately.
 
@@ -170,4 +172,4 @@ That the object shows two recurring minima at P_orb = 2.06999 d in both r and g:
 
 ## Corrections
 
-None yet.
+- 2026-12-15: re-verification against Gaia DR4 (dr3_neighbourhood crossmatch, vari_summary, epoch photometry) corrected the source identification: the DR3 G = 18.31 'pair member' has no probable DR4 counterpart, and the ZTF position resolves into three fainter DR4 sources holding only ~17% of the aperture flux; the eclipsing member is now honestly marked UNRESOLVED (the 2.04 arcsec component shows a marginal Gaia dimming at this period). Dilution revised: true primary depth ~0.25 mag. Also reconciled: the DR24-only epoch count is 64 unique post-cutoff epochs (one epoch appears in both DR23 and DR24 releases; the forensics' exact-timestamp dedup gives 63); the blind-test verdict is unchanged and was re-verified under additional random seeds and leave-one-night-out.
