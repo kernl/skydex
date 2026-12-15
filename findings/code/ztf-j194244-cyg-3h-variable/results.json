@@ -1,0 +1,174 @@
+{
+ "object": {
+  "ztf_name": "ZTF J194244.87+314639.3",
+  "oid": 686208400154571,
+  "field": 686,
+  "ccd": 8,
+  "ra": 295.686951,
+  "dec": 31.777575,
+  "median_r": 18.919,
+  "n_dr23_r": 642,
+  "tspan_d": 2390.69,
+  "n_dr24_only_r": 40,
+  "g_band": "ZTF g counterpart oid 686108400138703 at 0.099 arcsec: 230 clean DR23 g epochs, median g = 19.95, span 2,404 d. The g-band DR24 parquets were not pulled for this entry; the g-band comparison uses DR23.",
+  "median_g": 19.954,
+  "n_dr23_g": 230
+ },
+ "amplitude": {
+  "p2p_r_mag": 0.1752,
+  "definition": "frozen-model curve peak-to-peak"
+ },
+ "fit": {
+  "chi2red_6h": 1.7296
+ },
+ "holdout": {
+  "rule": "period re-derived on pre-2023 (HMJD<59945) epochs only; 6-harmonic offset-only predict 59945..60611.4; PASS = R2>0.3 AND above 500 random controls (seed 42)",
+  "P_rederived_d": 0.1412227,
+  "R2": 0.3837,
+  "max_R2_random": 0.1074,
+  "n_train": 555,
+  "n_test": 87,
+  "pass": true
+ },
+ "blind_dr24": {
+  "rule": "frozen model predicts never-seen DR24-only epochs (HMJD>60611.4); controls fit on DR23; 500 random periods, seed 99",
+  "n_test": 40,
+  "R2": 0.335,
+  "max_R2_random": 0.2034,
+  "pass": true
+ },
+ "freeze": {
+  "receipt_file": "f686_ls_freeze_receipt.txt",
+  "freeze_json_sha256": "8f3ddee0c033a59b38f35636fd3b092ba49bc9ec7bb4d8906cc5143c075446c8",
+  "prereg_sha256": "6fff5d854127f9b490bd023ac3b55bc8b15024754e0666dab86a90d9c0c9ec0d",
+  "note": "for this object the gate period 0.164521 d and the hold-out re-derived period 0.141223 d differ; the frozen model is the re-derived one (the model that passed the hold-out)"
+ },
+ "funnel": {
+  "zr_population_field686_c08": 149534,
+  "ls_candidates": 8763,
+  "gate_v3_ok": 1138,
+  "known_fast_check": 889,
+  "unknown_fast_check": 249,
+  "full_check_extra_known": 3,
+  "unknown_final": 246,
+  "chen2020_in_cone_of_246": 13,
+  "comb_parked": 1,
+  "holdout_tested": 245,
+  "holdout_pass": 4,
+  "insufficient_data_parked": 10,
+  "blind_dr24_pass": 2,
+  "blind_dr24_fail": 2,
+  "positive_control": {
+   "oid": 686208200024157,
+   "chen2020_name": "ZTFJ193610.89+324835.7",
+   "chen2020_period_d": 0.12514,
+   "our_period_d": 0.1251366,
+   "holdout_pass": true,
+   "dr24_pass": true
+  },
+  "novel_survivors": 1
+ },
+ "catalogs": {
+  "vsx_cone_60as": 0,
+  "simbad_cone_20as": 0,
+  "alerce": {
+   "cone_5as_hits": 0,
+   "note": "no ALeRCE object record at this position (base and /features both moot)"
+  },
+  "gaia_dr3_nearest": {
+   "sep_as": 0.19152747081715665,
+   "G": "19.258554",
+   "bp_rp": "1.541748",
+   "plx": "0.7699608793394922",
+   "ruwe": "4.32279",
+   "varflag": "NOT_AVAILABLE",
+   "source_id": "2033269820387116160"
+  },
+  "gaia_dr3_varflag": "NOT_AVAILABLE",
+  "gaia_dr4": {
+   "probable_counterpart_of_dr3_match": {
+    "dr4_source_id": "2033269820427764224",
+    "dr3_source_id": "2033269820387116160",
+    "angular_distance_mas": 29.7,
+    "magnitude_difference": 0.057,
+    "xmatch_probable": true,
+    "sep_from_ztf_as": 0.163,
+    "phot_g_mean_mag": 19.32,
+    "bp_rp": 1.61,
+    "phot_variable_flag": "VARIABLE"
+   },
+   "other_near_dr4_source": {
+    "dr4_source_id": "2033269820427764227",
+    "sep_from_ztf_as": 0.057,
+    "phot_g_mean_mag": 20.01,
+    "phot_variable_flag": "NOT_AVAILABLE",
+    "xmatch_probable": false,
+    "note": "233 mas from the DR3 source, delta-G 0.75 \u2014 Gaia does not consider it the counterpart"
+   },
+   "vari_summary_byid_rows": 3,
+   "vari_summary_flags_all_false": true,
+   "vari_classifier_best_class": "",
+   "framing": "Gaia DR4 flags the probable counterpart of the DR3 match as VARIABLE (phot_variable_flag), with no class and no period published; the variability itself is prior knowledge"
+  },
+  "chen_2020_ztf_catalog": {
+   "cone_10as_rows": 0
+  },
+  "mowlavi_2021_dr2_catalog": {
+   "cone_10as_rows": 0
+  },
+  "rpmgaia3_hit": {
+   "source_id": "2033269816109670784",
+   "sep_as": 5.4,
+   "G": 13.36,
+   "note": "field neighbour, not this star"
+  }
+ },
+ "chen_screening_note": "13 of the 246 catalogue-screen survivors were later found in Chen et al. 2020 (J/ApJS/249/18) via the all-catalogue VizieR cones shipped in the funnel record \u2014 the known-check gap is documented in the entry and catalog.csv",
+ "prereg": "prereg_holdout.md (sha256 6fff5d854127f9b4...)",
+ "periods": {
+  "P1_d": 0.1412227,
+  "P1_h": 3.3893,
+  "P1_source": "hold-out re-derivation on pre-2023 r epochs (the pre-registered decisive model per the freeze receipt)",
+  "P2_d": 0.1645207,
+  "P2_h": 3.9485,
+  "P2_source": "search-adopted (gate) period, full-sample DR23 r LS peak",
+  "alias_relation": "frequency difference ~1.002/day (near-sidereal alias pair)",
+  "verdict": "UNRESOLVED \u2014 the DR23 hold-out decisively prefers P1; the 40-epoch blind-DR24 window marginally prefers P2; both plausible pending more data"
+ },
+ "epochs": {
+  "T0_min_P1_r_hmjd": 59412.9472,
+  "T0_sigma_P1_r_d": 0.0556,
+  "T0_min_P2_r_hmjd": 59412.7072,
+  "T0_sigma_P2_r_d": 0.0635,
+  "T0_min_P1_g_hmjd": 59408.4191,
+  "T0_sigma_P1_g_d": 0.0442,
+  "sigma_method": "curvature-based formal estimate sigma = sqrt(2*s/|d2m/dt2| at the model extremum on a dense time-domain grid, with s = max(chi2_red, 1); conditional on the period and the 6-harmonic shape",
+  "r_g_phase_offset_P1": 0.065,
+  "r_g_phase_offset_P2": -0.095
+ },
+ "same_footing_comparison": {
+  "method": "independent refits, identical estimator for both periods: weighted 6-harmonic least squares, same epoch selection, same offset-only weighted-R2 scoring; r band",
+  "dr23_holdout_R2_P1": 0.3721,
+  "dr23_holdout_R2_P2": 0.0944,
+  "dr23_holdout_note": "fit on HMJD<59945, predict 59945-60611.4 (87 test epochs); the pre-registered hold-out re-derived the period and scored 0.3837 at P1 with 500 random controls (max 0.107)",
+  "dr24_R2_P1_refit": 0.3229,
+  "dr24_R2_P2_refit": 0.3556,
+  "dr24_note": "models fit on full DR23 r at each period, scored on the same 40 never-seen DR24-only epochs; the pre-registered frozen P1 model scored 0.3350 above all 500 random controls (max 0.2034, seed 99); the P2 comparison is post-hoc (added in re-verification before submission)",
+  "dr23_holdout_R2_P1_prereg_rederived": 0.3837,
+  "dr24_R2_P1_prereg_frozen": 0.335,
+  "dr24_maxctrl_500_seed99": 0.2034
+ },
+ "g_band_analysis": {
+  "dr23_fullsample_weighted_R2_P1": 0.1958,
+  "dr23_fullsample_weighted_R2_P2": 0.1228,
+  "dr23_holdout_R2_P1": -0.4276,
+  "dr23_holdout_R2_P2": -0.4085,
+  "holdout_note": "the g-band hold-out fails at BOTH periods (g = 19.95 is faint; the 2023-24 g window does not separate the periods)",
+  "p2p_P1": 0.2937,
+  "p2p_P2": 0.1862,
+  "chi2red_P1": 1.824,
+  "phase_coherence": "the g modulation is broadly in phase with r at both periods (min-light phase offsets +0.065 at P1, -0.095 at P2, each within ~1.5 sigma of zero)"
+ },
+ "claim_framing": "ZTF follow-up / characterization of a Gaia DR4-flagged variable. The pre-registered search found the object independently and its frozen model passed the blind battery; re-verification before submission identified the Gaia DR4 variability flag on the probable counterpart (the search-era screen had used the DR3 flag, which is NOT_AVAILABLE), so the claim is scoped to the ZTF characterization and the period comparison, not to the variability being new.",
+ "prereg_decisive_model": "the freeze receipt freezes the HOLD-OUT-RE-DERIVED model (P1) as the blind-test model; that model passed both DR24 criteria; the P2 (gate-period) comparison was added post-hoc in re-verification and is reported on the same footing"
+}

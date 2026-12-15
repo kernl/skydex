@@ -1,0 +1,7 @@
+f686 LS DR24 freeze receipt
+created (local): 2026-12-15T19:21:03.265392
+file: stage_results/f686_ls_freeze.json
+sha256: 8f3ddee0c033a59b38f35636fd3b092ba49bc9ec7bb4d8906cc5143c075446c8
+rule: models frozen on full DR23 zr (f686_cache_s0..s11) at the HOLD-OUT-RE-DERIVED period (the model blindtest.holdout_test validated; pre-SPLIT re-derivation, 6-harmonic offset-only prediction 59945..60611.4, PASS R2>0.3 AND above 500 random controls seed 42) BEFORE any f686 DR24 parquet read; dr24_test to follow with nrand=500 seed=99.
+note: for 686208400154571 the gate-adopted period 0.164521 d and the hold-out-re-derived period 0.141223 d differ; the frozen model is the re-derived one, which is the model that passed the hold-out (R2=0.384 vs max control 0.107).
+oids: 686208200024157, 686208300094331, 686208400147319, 686208400154571
