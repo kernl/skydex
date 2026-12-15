@@ -1,0 +1,599 @@
+{
+  "host": {
+    "name": "NGC 1567",
+    "ra_deg": 65.28648862013,
+    "dec_deg": -48.2546966044
+  },
+  "companion": {
+    "name": "ESO 202-IG 009",
+    "ra_deg": 65.26637,
+    "dec_deg": -48.30523,
+    "catalog": "NED"
+  },
+  "euclid_DR1_DOI": "10.26131/IRSA680",
+  "euclid_visit_products": [
+    {
+      "obs": "3618_VIS",
+      "date": "2024-09-07",
+      "product": "auxiliary",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/3618/EUC_VIS_SWL-PSF-000-000000-0000000__20250609T113606.140111Z.fits",
+      "etag": "\"d30e476ea080c6ecb87a93845ccb082d\"",
+      "bitpix": -32,
+      "width": 189,
+      "height": 189,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null
+    },
+    {
+      "obs": "5999_VIS",
+      "date": "2025-01-23",
+      "product": "auxiliary",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/5999/EUC_VIS_SWL-PSF-000-000000-0000000__20250609T062010.289005Z.fits",
+      "etag": "\"f394517bb794de4359b82e236c9234ed\"",
+      "bitpix": -32,
+      "width": 189,
+      "height": 189,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null
+    },
+    {
+      "obs": "3618_VIS",
+      "date": "2024-09-07",
+      "product": "science",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/3618/EUC_VIS_SWL-STK-000-000000-0000000__20250609T113606.140006Z.fits",
+      "etag": "\"ef60f23c3d3d61ad1dc6430804c7141d-396\"",
+      "bitpix": -32,
+      "width": 26312,
+      "height": 31541,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": "23.90000",
+      "x_axis_angle_deg": 3.504738387556405
+    },
+    {
+      "obs": "5999_VIS",
+      "date": "2025-01-23",
+      "product": "science",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/5999/EUC_VIS_SWL-STK-000-000000-0000000__20250609T062010.288916Z.fits",
+      "etag": "\"47b6fe4e6ce495c43297dd38154ea97b-399\"",
+      "bitpix": -32,
+      "width": 26575,
+      "height": 31460,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": "23.90000",
+      "x_axis_angle_deg": -139.6461874269125
+    },
+    {
+      "obs": "5626_VIS",
+      "date": "2025-01-02",
+      "product": "science",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/5626/EUC_VIS_SWL-STK-000-000000-0000000__20250608T150755.691921Z.fits",
+      "etag": "\"ff2aeb6590844f5aa0b223f524a6848f-400\"",
+      "bitpix": -32,
+      "width": 26595,
+      "height": 31469,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": "23.90000",
+      "x_axis_angle_deg": -120.15947213856624
+    },
+    {
+      "obs": "5626_VIS",
+      "date": "2025-01-02",
+      "product": "auxiliary",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/5626/EUC_VIS_SWL-PSF-000-000000-0000000__20250608T150755.692010Z.fits",
+      "etag": "\"078240384917e0da670b89c893a258ed\"",
+      "bitpix": -32,
+      "width": 189,
+      "height": 189,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null
+    },
+    {
+      "obs": "5999_VIS",
+      "date": "2025-01-23",
+      "product": "weight",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/5999/EUC_VIS_SWL-WGT-000-000000-0000000__20250609T062010.289018Z.fits",
+      "etag": "\"ce36b6dd3141a42c33ec6b03cf19db73-399\"",
+      "bitpix": -32,
+      "width": 26575,
+      "height": 31460,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null,
+      "x_axis_angle_deg": -139.6461874269125,
+      "wedge1_positive_fraction": 1.0,
+      "wedge1_positive_median": 332585.5,
+      "wedge2_positive_fraction": 1.0,
+      "wedge2_positive_median": 331927.875,
+      "wedge3_positive_fraction": 1.0,
+      "wedge3_positive_median": 332536.03125,
+      "control_positive_fraction": 1.0,
+      "control_positive_median": 236273.203125,
+      "companion_positive_fraction": 1.0,
+      "companion_positive_median": 351209.5625
+    },
+    {
+      "obs": "3618_VIS",
+      "date": "2024-09-07",
+      "product": "weight",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/3618/EUC_VIS_SWL-WGT-000-000000-0000000__20250609T113606.140126Z.fits",
+      "etag": "\"68d0f1e97379970188cf85801027fe4e-396\"",
+      "bitpix": -32,
+      "width": 26312,
+      "height": 31541,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null,
+      "x_axis_angle_deg": 3.504738387556405,
+      "wedge1_positive_fraction": 1.0,
+      "wedge1_positive_median": 10443.8759765625,
+      "wedge2_positive_fraction": 1.0,
+      "wedge2_positive_median": 209759.296875,
+      "wedge3_positive_fraction": 1.0,
+      "wedge3_positive_median": 308374.09375,
+      "control_positive_fraction": 1.0,
+      "control_positive_median": 109497.8828125,
+      "companion_positive_fraction": 1.0,
+      "companion_positive_median": 320598.34375
+    },
+    {
+      "obs": "3202_VIS",
+      "date": "2024-08-15",
+      "product": "auxiliary",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/3202/EUC_VIS_SWL-PSF-000-000000-0000000__20250609T061320.703540Z.fits",
+      "etag": "\"687493df41e5e661746665fc27228dc7\"",
+      "bitpix": -32,
+      "width": 189,
+      "height": 189,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null
+    },
+    {
+      "obs": "5626_VIS",
+      "date": "2025-01-02",
+      "product": "weight",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/5626/EUC_VIS_SWL-WGT-000-000000-0000000__20250608T150755.692024Z.fits",
+      "etag": "\"d25196ca3ad6c22b3b24e43a132ee2bd-400\"",
+      "bitpix": -32,
+      "width": 26595,
+      "height": 31469,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null,
+      "x_axis_angle_deg": -120.15947213856624,
+      "wedge1_positive_fraction": 1.0,
+      "wedge1_positive_median": 323513.6875,
+      "wedge2_positive_fraction": 1.0,
+      "wedge2_positive_median": 323941.78125,
+      "wedge3_positive_fraction": 1.0,
+      "wedge3_positive_median": 323634.71875,
+      "control_positive_fraction": 1.0,
+      "control_positive_median": 441846.90625,
+      "companion_positive_fraction": 1.0,
+      "companion_positive_median": 238955.78125
+    },
+    {
+      "obs": "3202_VIS",
+      "date": "2024-08-15",
+      "product": "science",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/3202/EUC_VIS_SWL-STK-000-000000-0000000__20250609T061320.703456Z.fits",
+      "etag": "\"8926eaf9e9012e3b418780a3721ada39-397\"",
+      "bitpix": -32,
+      "width": 26347,
+      "height": 31589,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": "23.90000",
+      "x_axis_angle_deg": 23.503001068011667
+    },
+    {
+      "obs": "5850_VIS",
+      "date": "2025-01-15",
+      "product": "auxiliary",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/5850/EUC_VIS_SWL-PSF-000-000000-0000000__20250612T120353.791544Z.fits",
+      "etag": "\"139090bfa9557459af253eabdb68aa81\"",
+      "bitpix": -32,
+      "width": 189,
+      "height": 189,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null
+    },
+    {
+      "obs": "3202_VIS",
+      "date": "2024-08-15",
+      "product": "weight",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/3202/EUC_VIS_SWL-WGT-000-000000-0000000__20250609T061320.703554Z.fits",
+      "etag": "\"b094513c46aa42cd3cdced4cde1842f9-397\"",
+      "bitpix": -32,
+      "width": 26347,
+      "height": 31589,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null,
+      "x_axis_angle_deg": 23.503001068011667,
+      "wedge1_positive_fraction": 1.0,
+      "wedge1_positive_median": 211821.171875,
+      "wedge2_positive_fraction": 1.0,
+      "wedge2_positive_median": 310391.0625,
+      "wedge3_positive_fraction": 1.0,
+      "wedge3_positive_median": 310332.3125,
+      "control_positive_fraction": 1.0,
+      "control_positive_median": 214755.140625,
+      "companion_positive_fraction": 1.0,
+      "companion_positive_median": 224629.375
+    },
+    {
+      "obs": "5850_VIS",
+      "date": "2025-01-15",
+      "product": "science",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/5850/EUC_VIS_SWL-STK-000-000000-0000000__20250612T120353.791453Z.fits",
+      "etag": "\"0fe9c7b9b5c0c00bc1ebe181b2bed0a9-400\"",
+      "bitpix": -32,
+      "width": 26609,
+      "height": 31464,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": "23.90000",
+      "x_axis_angle_deg": -129.6118883977986
+    },
+    {
+      "obs": "3114_VIS",
+      "date": "2024-08-10",
+      "product": "science",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/3114/EUC_VIS_SWL-STK-000-000000-0000000__20250610T132125.165033Z.fits",
+      "etag": "\"1a256e1b1b81c881d583921577f26e23-397\"",
+      "bitpix": -32,
+      "width": 26351,
+      "height": 31593,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": "23.90000",
+      "x_axis_angle_deg": 25.055411152788864
+    },
+    {
+      "obs": "3114_VIS",
+      "date": "2024-08-10",
+      "product": "auxiliary",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/3114/EUC_VIS_SWL-PSF-000-000000-0000000__20250610T132125.165118Z.fits",
+      "etag": "\"6ad28d2f5a9a163c9fe1ffb3f9be0c83\"",
+      "bitpix": -32,
+      "width": 189,
+      "height": 189,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null
+    },
+    {
+      "obs": "5850_VIS",
+      "date": "2025-01-15",
+      "product": "weight",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/5850/EUC_VIS_SWL-WGT-000-000000-0000000__20250612T120353.791558Z.fits",
+      "etag": "\"56ca5f8a1b249367d56898b3712659aa-400\"",
+      "bitpix": -32,
+      "width": 26609,
+      "height": 31464,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null,
+      "x_axis_angle_deg": -129.6118883977986,
+      "wedge1_positive_fraction": 1.0,
+      "wedge1_positive_median": 438518.65625,
+      "wedge2_positive_fraction": 1.0,
+      "wedge2_positive_median": 438055.5,
+      "wedge3_positive_fraction": 1.0,
+      "wedge3_positive_median": 437753.21875,
+      "control_positive_fraction": 1.0,
+      "control_positive_median": 222357.0625,
+      "companion_positive_fraction": 1.0,
+      "companion_positive_median": 334916.78125
+    },
+    {
+      "obs": "3114_VIS",
+      "date": "2024-08-10",
+      "product": "weight",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS/3114/EUC_VIS_SWL-WGT-000-000000-0000000__20250610T132125.165132Z.fits",
+      "etag": "\"405a91d1668920a5fcd97fb71ddd2d69-397\"",
+      "bitpix": -32,
+      "width": 26351,
+      "height": 31593,
+      "rotation_deg": null,
+      "bunit": null,
+      "zen": null,
+      "x_axis_angle_deg": 25.055411152788864,
+      "wedge1_positive_fraction": 1.0,
+      "wedge1_positive_median": 408373.96875,
+      "wedge2_positive_fraction": 1.0,
+      "wedge2_positive_median": 317069.0,
+      "wedge3_positive_fraction": 1.0,
+      "wedge3_positive_median": 206352.328125,
+      "control_positive_fraction": 1.0,
+      "control_positive_median": 411912.5,
+      "companion_positive_fraction": 1.0,
+      "companion_positive_median": 217862.90625
+    }
+  ],
+  "mosaic_inputs": [
+    {
+      "file": "H.fits",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101284315/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101284315-8FE2C7_20250926T213417.763629Z_00.00.fits",
+      "etag": "\"2fed99d2c2e9f04e3b3f10d887997986-80\"",
+      "sha256": "b6034bddbc48d39ac8b297bb374dd7d63d5fb7456430f0755a95a3cc3794a7ef"
+    },
+    {
+      "file": "J.fits",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101284315/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101284315-CA5F2F_20250926T213947.983156Z_00.00.fits",
+      "etag": "\"c96e1c9d6a2e31f367b83973e858805e-80\"",
+      "sha256": "9dc7ce2fc3abe62f71e6d8b5c733d30ec144decb7125f24c190a2db3416bd385"
+    },
+    {
+      "file": "Y.fits",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101284315/NISP/EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE101284315-460721_20250926T213024.798920Z_00.00.fits",
+      "etag": "\"57d228444ab40c3498cd76dd28082522-80\"",
+      "sha256": "898f054d9c9e9734d39426eb463c8019fc9f04f73ed0129bc7d93184f197dbc1"
+    },
+    {
+      "file": "extra.fits",
+      "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=65.28648862&dec=-48.28&layer=ls-dr10&bands=iz&pixscale=0.65&size=850",
+      "etag": null,
+      "sha256": "e2c96d3ad2d0b2986b65445e0d47b9396756391976de0891ba953fcbb4e4a07f"
+    },
+    {
+      "file": "sky.fits",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101284315/VIS/EUC_MER_BGMOD-VIS_TILE101284315-BC66D4_20250927T155657.358508Z_00.00.fits",
+      "etag": "\"d940e96b30baacb93ac7f4bf4a11b141-80\"",
+      "sha256": "c6560bd823d9526b11f1da977b2dbb0cca94e40c9619ed618a8dcf1dcd1a9ce4"
+    },
+    {
+      "file": "viswide.fits",
+      "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101284315/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101284315-C208AB_20250927T155657.358719Z_00.00.fits",
+      "etag": "\"979cbe5420254f921dc7767ae73e52f1-80\"",
+      "sha256": "4f3867c73c2dfb296e60acfde0a3243243b4dd5d66df6698b715832f3b4240a8"
+    },
+    {
+      "file": "wide.fits",
+      "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=65.28648862&dec=-48.28&layer=ls-dr10&bands=gr&pixscale=0.65&size=850",
+      "etag": null,
+      "sha256": "583163a7f5f7f6bc363c1603a6c67af5b5c8a242469f2a73ced2ab5e2cd8c7e8"
+    }
+  ],
+  "legacy_DR10_brick_input_list": "https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/south/coadd/065/0653m482/legacysurvey-0653m482-ccds.fits",
+  "legacy_context_cutout_url": "https://www.legacysurvey.org/viewer/cutout.jpg?ra=65.28648862&dec=-48.25469660&layer=ls-dr10&pixscale=0.5&size=512",
+  "legacy_context_image_credit": "Legacy Surveys / D. Lang (Perimeter Institute)",
+  "decam_DR10_input_metadata": {
+    "604431": {
+      "id": "604431",
+      "date": 57747.24433074,
+      "orientation": "N28",
+      "weight_pos_wedge": 0.9910394265232975,
+      "weight_pos_whole_ring": 0.5227853356326244,
+      "weight_med_control": 120.50426483154297,
+      "fwhm": 1.2069068096058,
+      "unit": "nMgy/arcsec\u00b2"
+    },
+    "604432": {
+      "id": "604432",
+      "date": 57747.24569927,
+      "orientation": "N28",
+      "weight_pos_wedge": 1.0,
+      "weight_pos_whole_ring": 0.5235837005812097,
+      "weight_med_control": 193.43508911132812,
+      "fwhm": 1.252345278007418,
+      "unit": "nMgy/arcsec\u00b2"
+    },
+    "621956": {
+      "id": "621956",
+      "date": 57802.09969925,
+      "orientation": "S19",
+      "weight_pos_wedge": 1.0,
+      "weight_pos_whole_ring": 0.9999840327010283,
+      "weight_med_control": 162.92323303222656,
+      "fwhm": 1.0560602390131375,
+      "unit": "nMgy/arcsec\u00b2"
+    },
+    "797962": {
+      "id": "797962",
+      "date": 58452.29004903,
+      "orientation": "N22",
+      "weight_pos_wedge": 1.0,
+      "weight_pos_whole_ring": 0.9976208724532158,
+      "weight_med_control": 85.96988677978516,
+      "fwhm": 0.9744054491682518,
+      "unit": "nMgy/arcsec\u00b2"
+    },
+    "799841": {
+      "id": "799841",
+      "date": 58457.30150049,
+      "orientation": "N22",
+      "weight_pos_wedge": 0.9969534050179212,
+      "weight_pos_whole_ring": 0.9994251772370186,
+      "weight_med_control": 225.88404846191406,
+      "fwhm": 1.8367424537450066,
+      "unit": "nMgy/arcsec\u00b2"
+    }
+  },
+  "decam_archive_cutouts": {
+    "604431": {
+      "image": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/aab4b780b67751f7ec9b8c73db3b2edf/?hdus=0,58",
+        "archive_filename": "c4d_161225_055413_ooi_r_ls9.fits.fz",
+        "full_archive_md5": "aab4b780b67751f7ec9b8c73db3b2edf",
+        "cutout_sha256": "fb0b4531d56d0da0057f2d3902ddf306c1335864e3ce77d8d9aedb035ec39d42"
+      },
+      "wtmap": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/953e78cfd4968dcd3072c20b7ec93806/?hdus=0,58",
+        "archive_filename": "c4d_161225_055413_oow_r_ls9.fits.fz",
+        "full_archive_md5": "953e78cfd4968dcd3072c20b7ec93806",
+        "cutout_sha256": "19aaf9fe795229438476ea569bd9d299e9749a40aad6f1fe6835d5855c0d2b6b"
+      },
+      "dqmask": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/789122843a4f2cf47767f6744797f122/?hdus=0,58",
+        "archive_filename": "c4d_161225_055413_ood_r_ls9.fits.fz",
+        "full_archive_md5": "789122843a4f2cf47767f6744797f122",
+        "cutout_sha256": "c68a64ef6277ecfd47618ac3719a81bdb3430c9e0e071d00a5656c4dbd6115d5"
+      }
+    },
+    "604432": {
+      "image": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/dd491aa8534a403b6ad07ef59cf25eef/?hdus=0,58",
+        "archive_filename": "c4d_161225_055608_ooi_g_ls9.fits.fz",
+        "full_archive_md5": "dd491aa8534a403b6ad07ef59cf25eef",
+        "cutout_sha256": "8d7c5a919ca93f9015797f4a8d3d1ae79b3cf787c9a30e824aaffe8fa2e188f1"
+      },
+      "wtmap": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/626be9815cfd0aacfc90d5bc4fc27c64/?hdus=0,58",
+        "archive_filename": "c4d_161225_055608_oow_g_ls9.fits.fz",
+        "full_archive_md5": "626be9815cfd0aacfc90d5bc4fc27c64",
+        "cutout_sha256": "b3e4cb3550db96aa395dd671c1366276fb88b87acd4f176119e604b717564e83"
+      },
+      "dqmask": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/90062d5e1acdf8d320bd13620e8e3cfc/?hdus=0,58",
+        "archive_filename": "c4d_161225_055608_ood_g_ls9.fits.fz",
+        "full_archive_md5": "90062d5e1acdf8d320bd13620e8e3cfc",
+        "cutout_sha256": "3749360b5a8ba41f0a7d8d1638574c593675f7514c04b6d422a9e4a03c175b3f"
+      }
+    },
+    "621956": {
+      "image": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/28a6b8d5e83103983ba2d879074336d7/?hdus=0,18",
+        "archive_filename": "c4d_170218_022553_ooi_g_ls9.fits.fz",
+        "full_archive_md5": "28a6b8d5e83103983ba2d879074336d7",
+        "cutout_sha256": "2834733cd7273ce9a5c9ea176d496cee93f51313b949cf03ffe6fb7599ce3cc6"
+      },
+      "wtmap": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/50f8ac716e68daac2b6f43aa04e16462/?hdus=0,18",
+        "archive_filename": "c4d_170218_022553_oow_g_ls9.fits.fz",
+        "full_archive_md5": "50f8ac716e68daac2b6f43aa04e16462",
+        "cutout_sha256": "5b60014425fc72ddc815ba7f158d5a99bf2453da32eb1b79c8764c339612e80f"
+      },
+      "dqmask": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/effd7cab3c15a6369eb2e640daf0abe2/?hdus=0,18",
+        "archive_filename": "c4d_170218_022553_ood_g_ls9.fits.fz",
+        "full_archive_md5": "effd7cab3c15a6369eb2e640daf0abe2",
+        "cutout_sha256": "95674a479551bec9571f7cb041b53ad62511a45008d57bc5136d50814abbead6"
+      }
+    },
+    "797962": {
+      "image": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/0e0abccabbeb455928408da121fd6a5f/?hdus=0,53",
+        "archive_filename": "c4d_181130_065740_ooi_r_ls9.fits.fz",
+        "full_archive_md5": "0e0abccabbeb455928408da121fd6a5f",
+        "cutout_sha256": "f9c4f23ec9e9c0348452ff5bda141d235851ae82e64a22cd8ea7b9038f6a873e"
+      },
+      "wtmap": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/e8f22cbb6c2a6ee56bc83b50c6c6add3/?hdus=0,53",
+        "archive_filename": "c4d_181130_065740_oow_r_ls9.fits.fz",
+        "full_archive_md5": "e8f22cbb6c2a6ee56bc83b50c6c6add3",
+        "cutout_sha256": "b94ca17cf1f66f1c3e091cbdf98476c5823240a8cbeb06f09a3d5c0f0e1f64b6"
+      },
+      "dqmask": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/cdc308452b4692bcb99755385d711e78/?hdus=0,53",
+        "archive_filename": "c4d_181130_065740_ood_r_ls9.fits.fz",
+        "full_archive_md5": "cdc308452b4692bcb99755385d711e78",
+        "cutout_sha256": "1eaf95d2eff53cb21db66cad3b320ea6335a7d149786f6060e977dbae03aaaee"
+      }
+    },
+    "799841": {
+      "image": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/57fe394d11b231dacf8d46ec7c7f8298/?hdus=0,53",
+        "archive_filename": "c4d_181205_071409_ooi_g_ls9.fits.fz",
+        "full_archive_md5": "57fe394d11b231dacf8d46ec7c7f8298",
+        "cutout_sha256": "3fc695ab18e06379faba120df1ffd3fd59756de710e642fc584ca08ccccedef8"
+      },
+      "wtmap": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/f25c07ce71e5ece60840c8ed87827cfa/?hdus=0,53",
+        "archive_filename": "c4d_181205_071409_oow_g_ls9.fits.fz",
+        "full_archive_md5": "f25c07ce71e5ece60840c8ed87827cfa",
+        "cutout_sha256": "19653d456d61b1b520902d8a3fd12b6051656a637e73d73aa8b3be5af6120b50"
+      },
+      "dqmask": {
+        "cut_url": "https://astroarchive.noirlab.edu/api/retrieve/6eaa97e0940734490fac97c5be61b353/?hdus=0,53",
+        "archive_filename": "c4d_181205_071409_ood_g_ls9.fits.fz",
+        "full_archive_md5": "6eaa97e0940734490fac97c5be61b353",
+        "cutout_sha256": "0766a79ce160d26a68ed0055f5f6e29d7fe7240c8947179f8e12aa7b4ba52392"
+      }
+    }
+  },
+  "decam_2013_individual_exposures": [
+    {
+      "expnum": 166752,
+      "ccd": "S30",
+      "FITS_HDU_index": 2,
+      "url": "https://astroarchive.noirlab.edu/api/retrieve/82cec83199edc3b861a5adf96f8c0cca/",
+      "UTC_date": "2013-01-08",
+      "program": "2012B-0003",
+      "exposure_s": 90,
+      "filter": "g",
+      "used_by_local_DR10_brick": false,
+      "weight_and_DQ_available_in_test": false
+    },
+    {
+      "expnum": 166762,
+      "ccd": "S20",
+      "FITS_HDU_index": 8,
+      "url": "https://astroarchive.noirlab.edu/api/retrieve/67ea3c2480fe9d52f51faf232be4ba75/",
+      "UTC_date": "2013-01-08",
+      "program": "2012B-0003",
+      "exposure_s": 90,
+      "filter": "g",
+      "used_by_local_DR10_brick": false,
+      "weight_and_DQ_available_in_test": false
+    }
+  ],
+  "priority_check": {
+    "source": "https://academic.oup.com/mnras/article/544/1/735/8266791#supplementary-data",
+    "DOI": "10.1093/mnras/staf1647",
+    "archive_sha256": "a24d6e9f98d573889cdabc3a76bec56756b76d16266ca74f285b1ca3d2c369fb",
+    "table": "electronic_tables/Table1.csv",
+    "row_count": 19387,
+    "normalized_aliases": [
+      "2MASXJ042108734815174",
+      "AM0419482",
+      "ESO202009",
+      "ESO202010",
+      "ESO202IG009",
+      "NGC1567",
+      "PGC014934",
+      "PGC14934"
+    ],
+    "exact_matches": [
+      {
+        "Name": "ESO202-009",
+        "Votes": "{Plumes: 2, Tails: 1, No: 4, Streams: 1}",
+        "No": "4",
+        "Streams": "1",
+        "Tails": "1",
+        "Plumes": "2",
+        "Shells": "0",
+        "Disturbed": "0",
+        "Spiral": "0",
+        "Curiosities": "0",
+        "Majority feature": "Plumes",
+        "Score": "0.25",
+        "STRRINGS": ""
+      },
+      {
+        "Name": "NGC1567",
+        "Votes": "{Tails: 2, Streams: 3, No: 2, Shells: 2}",
+        "No": "2",
+        "Streams": "3",
+        "Tails": "2",
+        "Plumes": "0",
+        "Shells": "2",
+        "Disturbed": "0",
+        "Spiral": "0",
+        "Curiosities": "0",
+        "Majority feature": "Streams",
+        "Score": "0.33",
+        "STRRINGS": ""
+      }
+    ],
+    "interpretation": "The object had prior visual classifications including shell votes. Table 1 does not localize those classifications. No target/companion alias match in Table B1/B2 or region_file_streams; that is not proof of priority on specific geometry."
+  }
+}
