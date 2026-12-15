@@ -2,7 +2,7 @@
 id: ztf-j194159-cygnus-x-eclipsing-binary
 name: ZTF J194159.36+324022.8
 short_description: "Candidate eclipsing binary in Cygnus X: 0.17-mag minima at proposed P = 2.070 d, blind-confirmed on 2024-25 ZTF data"
-claim: Candidate discovery of ZTF J194159.36+324022.8, an uncatalogued eclipsing binary with a proposed orbital period 2.06999 d showing two minima (primary 0.174 mag, secondary 0.169 mag in r), found as one of two survivors of the pre-registered BLS eclipse search of ZTF field 686 (244,910 stars searched, 906 gate passers, 87 hold-out passers, 21 blind-DR24 passers, 19 of which were killed by event-level forensics), with the frozen box model predicting 64 never-seen 2024-25 epochs and g-band dimming at the eclipse epochs.
+claim: Candidate discovery of ZTF J194159.36+324022.8, a candidate eclipsing binary with no prior catalogued period or eclipsing classification, with a proposed orbital period 2.06999 d showing two minima (primary 0.174 mag, secondary 0.169 mag in r), found as one of two survivors of the pre-registered BLS eclipse search of ZTF field 686 (244,910 stars searched, 906 gate passers, 87 hold-out passers, 21 blind-DR24 passers, 19 of which were killed by event-level forensics), with the frozen box model predicting 64 never-seen 2024-25 epochs and g-band dimming at the eclipse epochs.
 claim_type: new discovery
 status: candidate
 kind: eclipsing-binary-candidate
@@ -47,8 +47,8 @@ summary_rows:
   value: "244,910 stars → 2 claims"
   dim: "8,942 stage-1 → 906 gated → 512 known / 394 unknown → 232 non-comb → 87 hold-out → 21 blind-DR24 → 2 forensics survivors"
 - label: catalogs
-  value: "0 variability entries"
-  dim: "VSX (60\"), SIMBAD, ALeRCE, VizieR all-catalogue cone, Gaia DR4 class/period for every source within 2 arcsec — no variable classification or period at this position"
+  value: "no class or period; 1 prior candidate-variable listing"
+  dim: "VSX (60\"), SIMBAD, ALeRCE empty; Gaia DR4: no class/period for any source within 2 arcsec. The Gaia DR2 source at about 0.1 arcsec is listed as a candidate variable (dimensionless amplitude proxy 0.088, no class, no period) by Mowlavi et al. (2021)"
 
 viewer_data:
   export_pill: "P_orb = 2.0700 d · two 0.17-mag minima · blind-confirmed on 2024-25 ZTF · r = 18.0"
@@ -114,8 +114,8 @@ known_check:
   - "SIMBAD TAP 20 arcsec cone — no object"
   - 'Gaia DR4: no variability classification, period, or unsupervised/EB/rotation entry for any source within 2 arcsec (the 0.11 arcsec source is not even in vari_summary); the VARIABLE-flagged DR4 sources at 4.91 and 7.91 arcsec are different stars varying at other periods (refuted at this ephemeris)'
   - "ALeRCE broker — no detections"
-  - 'VizieR all-catalogue cone, 10" — positional catalogues only, none variable-star'
-  result: 'No period or classification published for the eclipsing knot at this position (VSX, SIMBAD, ALeRCE, the VizieR cone all empty; no Gaia DR4 class, period, or unsupervised flag for any of the sub-2-arcsec sources). The only prior designations are all-sky crossmatch entries (Gaia DR3/DR4, PS1/2MASS via the cone, and the unclassified ALeRCE alert objects).'
+  - 'VizieR all-catalogue cone, 10" — one variability hit: Gaia DR2 2034870778045459584 (about 0.1 arcsec) is listed as a candidate variable in the Gaia DR2 large-amplitude-variables catalogue of Mowlavi et al. 2021 (J/A+A/648/A44/tabled1; dimensionless amplitude proxy AmpG 0.088, no period, no classification)'
+  result: 'No period or classification published for the eclipsing knot at this position (VSX, SIMBAD, ALeRCE empty; the only VizieR-cone variability hit is the Mowlavi et al. 2021 candidate-variable listing of the DR2 source at about 0.1 arcsec — amplitude proxy only, no class, no period; no Gaia DR4 class, period, or unsupervised flag for any of the sub-2-arcsec sources). The only prior designations are all-sky crossmatch entries (Gaia DR3/DR4, PS1/2MASS via the cone, and the unclassified ALeRCE alert objects).'
 
 reported_to: "not yet"
 ---
@@ -141,7 +141,7 @@ reported_to: "not yet"
 - Minima depths (r, per-night medians): primary 0.174 mag, secondary 0.169 mag; minima observed on 24 + 23 distinct nights.
 - Blind tests: hold-out R² = 0.372 (r2 branch); DR24 R² = 0.497 on 64 epochs (r2 branch), 6 of them in-box.
 - g band: 724 clean epochs; dips confirmed as above.
-- Gaia: the ZTF position is a sub-2-arcsec knot of three DR4 sources (0.11 arcsec, G = 20.72; 1.24 arcsec, G = 19.98; 2.04 arcsec, G = 20.46 — POSSIBLE). The DR3 G = 18.31 detection at 0.10 arcsec (RUWE 1.84), which DR3 alone suggested was the bright pair member, has NO probable DR4 counterpart — whether it is real or a DR3 blend artifact is undetermined. Flux budget at 2.5 arcsec FWHM: the three DR4 knot members together hold only ~17% of the blended ZTF aperture flux (each would give at most 0.09 mag if it vanished entirely), so the observed 0.17-mag dips require the dominant (r ~ 18) component of the blend; a model-dependent estimate of the true eclipse depth is ~0.25 mag, assuming that component holds ~72% of the blended light (the observed blended depth is 0.174 mag). Which physical star eclipses is UNRESOLVED at ZTF/Gaia-DR4-photometry resolution; the 2.04 arcsec member shows a marginal Gaia dimming at this period (z = 2.2 at the primary window, 3.7 with both minima folded).
+- Gaia: the ZTF position is a sub-2-arcsec knot of three DR4 sources (0.11 arcsec, G = 20.72; 1.24 arcsec, G = 19.98; 2.04 arcsec, G = 20.46 — POSSIBLE). The DR3 G = 18.31 detection at 0.10 arcsec (RUWE 1.84), which DR3 alone suggested was the bright pair member, has NO probable DR4 counterpart — whether it is real or a DR3 blend artifact is undetermined. The same source (Gaia DR2 id 2034870778045459584) is listed as a candidate variable by Mowlavi et al. (2021) — dimensionless amplitude proxy AmpG 0.088, no class or period — and whether this source produces the ZTF dips is unknown (the eclipsing member of the blend is unresolved). Flux budget at 2.5 arcsec FWHM: the three DR4 knot members together hold only ~17% of the blended ZTF aperture flux (each would give at most 0.09 mag if it vanished entirely), so the observed 0.17-mag dips require the dominant (r ~ 18) component of the blend; a model-dependent estimate of the true eclipse depth is ~0.25 mag, assuming that component holds ~72% of the blended light (the observed blended depth is 0.174 mag). Which physical star eclipses is UNRESOLVED at ZTF/Gaia-DR4-photometry resolution; the 2.04 arcsec member shows a marginal Gaia dimming at this period (z = 2.2 at the primary window, 3.7 with both minima folded).
 
 ## Inferred
 
@@ -151,7 +151,7 @@ reported_to: "not yet"
 
 ## Confidence
 
-That the dips recur at the frozen box period P_ref = 1.034994 d in both r and g: **high** — computed (frozen-model blind prediction on never-seen 2024-25 data above all 500 random controls; 48/69 in-box epoch dip fraction across 47 nights; g-band median deviation +3.8σ at the dips vs +2.8σ at in-box non-dip control epochs — a real but muted contrast). That it is unpublished: **high** — a judgment based on empty VSX/SIMBAD/Gaia-vari/ALeRCE/VizieR-cone checks; the residual risk is an obscure publication not indexed by these services. That P_orb is 2 × P_ref rather than P_ref: **low** — two antipodal clusters at the 2P fold arise under both readings (folding a P_ref-repeating signal at twice its interval produces the same pattern), and the near-equal cluster depths (0.174 vs 0.169 mag) do not break the degeneracy; the doubling is the standard eclipsing-binary reading, adopted as the proposed orbital period pending independent confirmation. The subtype (EW vs EA): **low**, a judgment call pending spectroscopy.
+That the dips recur at the frozen box period P_ref = 1.034994 d in both r and g: **high** — computed (frozen-model blind prediction on never-seen 2024-25 data above all 500 random controls; 48/69 in-box epoch dip fraction across 47 nights; g-band median deviation +3.8σ at the dips vs +2.8σ at in-box non-dip control epochs — a real but muted contrast). That the period and eclipsing classification are unpublished: **high** — VSX/SIMBAD/ALeRCE empty; the only prior evidence is variability without a class or period (the Mowlavi et al. 2021 candidate-variable listing at 0.10 arcsec, and no Gaia DR4 class/period within 2 arcsec); the residual risk is an obscure publication not indexed by these services. That P_orb is 2 × P_ref rather than P_ref: **low** — two antipodal clusters at the 2P fold arise under both readings (folding a P_ref-repeating signal at twice its interval produces the same pattern), and the near-equal cluster depths (0.174 vs 0.169 mag) do not break the degeneracy; the doubling is the standard eclipsing-binary reading, adopted as the proposed orbital period pending independent confirmation. The subtype (EW vs EA): **low**, a judgment call pending spectroscopy.
 
 ## Left out
 
@@ -171,6 +171,8 @@ That the dips recur at the frozen box period P_ref = 1.034994 d in both r and g:
 `python3 findings/code/ztf-j194159-cygnus-x-eclipsing-binary/analyze.py` verifies every quoted number from the shipped `results.json` (offline; no network). The code package also contains the 295-row funnel audit (`catalog.csv`), the full pre-registration with all amendments (`prereg_holdout.md`), the freeze-before-download receipts (`receipts_bls_f686.txt`), and this object's frozen box model. Raw light curves: `https://irsa.ipac.caltech.edu/data/ZTF/lc_dr23/0/field000686/ztf_000686_zr_c08_q1-4_dr23.parquet` (+ zg; DR24 at `lc_dr24/0/field000686/`), IRSA, public.
 
 ## Corrections
+
+- 2026-12-15 (third follow-up): catalog wording corrected. The VizieR all-catalogue cone had been described as "positional catalogues only, none variable-star" — it also returns Gaia DR2 2034870778045459584 (about 0.1 arcsec, the DR3 G = 18.31 detection) listed as a candidate variable in the Mowlavi et al. (2021) Gaia DR2 large-amplitude-variables catalogue (J/A+A/648/A44/tabled1; dimensionless amplitude proxy AmpG 0.088, no period, no classification). The claim is rescoped accordingly (no prior catalogued period or eclipsing classification; the prior candidate-variable listing is disclosed), and whether this source produces the ZTF dips is stated as unknown. No numbers, plots, or verdicts change.
 
 - 2026-12-15: re-verification against Gaia DR4 (dr3_neighbourhood crossmatch, vari_summary, epoch photometry) corrected the source identification: the DR3 G = 18.31 'pair member' has no probable DR4 counterpart, and the ZTF position resolves into three fainter DR4 sources holding only ~17% of the aperture flux; the eclipsing member is now honestly marked UNRESOLVED (the 2.04 arcsec component shows a marginal Gaia dimming at this period). Dilution revised: true primary depth ~0.25 mag. Also reconciled: the DR24-only epoch count is 64 unique post-cutoff epochs (one epoch appears in both DR23 and DR24 releases; the forensics' exact-timestamp dedup gives 63); the blind-test verdict is unchanged and was re-verified under additional random seeds and leave-one-night-out.
 - 2026-12-15 (follow-up): wording tightened. The orbital period is labelled proposed (the 2P reading rests on the antipodal dip-phase clusters, not on a resolved half-period ambiguity), and the ~0.25 mag intrinsic depth is labelled model-dependent — it assumes the still-unidentified dominant component of the blend holds ~72% of the light; the observed blended depth is 0.174 mag.
