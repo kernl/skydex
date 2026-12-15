@@ -2,7 +2,7 @@
 id: ztf-j211151-cyg-rift-variable
 name: ZTF J211151.04+324408.5
 short_description: "3.46-hour variable in the Cygnus rift; fine-period model passed the 2025 blind test; Gaia DR4: variable, automated ECL"
-claim: Candidate detection of ZTF J211151.04+324408.5, a single-wave periodic variable with P = 0.1441422 d (3.459 h), r = 18.65, amplitude 0.15 mag (larger in g), not previously catalogued with a class or period (Gaia DR4 flags the source VARIABLE with an automated ECL classification and no published period), found as the only candidate to reach the blind 2025 DR24 step of a pre-registered two-field ZTF DR23 search of 98,760 stars (gates, catalogue checks, 2023-24 hold-out). Under the pre-registered rule the search-adopted model decides the blind verdict, and the adopted model (near-sidereal comb peak 0.1684971 d) failed (R² = 0.152 < 0.3) and the fine-period model 0.1441422 d, frozen alongside per amendment v4, passed both criteria (R² = 0.453 > 0.3, above all 500 random controls). The claim adopts the fine period on the totality of the evidence (both bands’ fine peaks, the hold-out re-derivation, and the 3:1 DR24 preference) and states the adopted-model failure in full.
+claim: Candidate detection of ZTF J211151.04+324408.5, a single-wave periodic variable with P = 0.1441422 d (3.459 h), r = 18.65, amplitude 0.15 mag (larger in g), not previously catalogued with a class or published period (Gaia DR4 flags the source VARIABLE with an automated ECL classification and no published period; ALeRCE’s automated features include period estimates near both comb members, with no exposure of when they first appeared), found as the only candidate to reach the blind 2025 DR24 step of a pre-registered two-field ZTF DR23 search of 98,760 stars (gates, catalogue checks, 2023-24 hold-out). Under the pre-registered rule the search-adopted model decides the blind verdict, and the adopted model (near-sidereal comb peak 0.1684971 d) failed (R² = 0.152 < 0.3) and the fine-period model 0.1441422 d, frozen alongside per amendment v4, passed both criteria (R² = 0.453 > 0.3, above all 500 random controls). The claim adopts the fine period on the totality of the evidence (both bands’ fine peaks, the hold-out re-derivation, and the 3:1 DR24 preference) and states the adopted-model failure in full.
 claim_type: new discovery
 status: candidate
 kind: variable-star-candidate
@@ -21,7 +21,7 @@ identifiers:
 - ZTF DR23/DR24 objectid 689208200019101 (field 689, CCD 08)
 - Gaia DR3 1854728506624646912
 - TIC 1952907881
-- ALeRCE ZTF22abknpds (0.1 arcsec, this star; unclassified, no period in the ALeRCE API)
+- ALeRCE ZTF22abknpds (0.1 arcsec, this star; unclassified; automated feature periods near both comb members — see known_check)
 
 images:
   cutout: null
@@ -47,7 +47,7 @@ summary_rows:
   dim: "1,409 LS candidates → 147 gate passers → 27 uncatalogued → 10 tested → 1 reaching the blind step (adopted model FAIL, fine model PASS)"
 - label: catalogs
   value: "Gaia DR4: VARIABLE, automated ECL; no period"
-  dim: "VSX (0 within 60\") and SIMBAD clean; Gaia DR4 phot_variable_flag = VARIABLE with an automated ECL classification (prob 0.94), no period or EB solution; ALeRCE unclassified"
+  dim: "VSX (0 within 60\") and SIMBAD clean; Gaia DR4 phot_variable_flag = VARIABLE with an automated ECL classification (prob 0.94), no period or EB solution; ALeRCE unclassified, its features endpoint carries pipeline period estimates near both comb members (v27.5.6)"
 - label: star
   value: "G = 18.72 · BP-RP = 0.96"
   dim: "Gaia DR3 parallax -0.019 mas (insignificant) · RUWE 1.05 · Cygnus rift, E(B-V) ≈ 0.14 field"
@@ -134,7 +134,7 @@ known_check:
   - 'Gaia DR3 phot_variable_flag + source 1854728506624646912 (0.135") — NOT_AVAILABLE'
   - 'Gaia DR4 gaia_source: phot_variable_flag = VARIABLE (recheck 2026-12-15)'
   - 'Gaia DR4 vari_classifier_result: best class ECL, probability 0.941 (classifier Ovr); vari_eclipsing_binary: 0 rows — no solution or period; vari_summary query 408-timeout at recheck'
-  - 'ALeRCE broker, 15" — ZTF22abknpds at 0.1" IS this star (17 detections, no class or period assigned); ZTF18acniupn at 10.6" is a neighbour'
+  - 'ALeRCE broker, 15" — ZTF22abknpds at 0.1" IS this star (17 detections, no class assigned); its /features endpoint carries automated pipeline period estimates near both comb members (version 27.5.6: Period_band 0.144129 d, Multiband_period 0.168447 d; an older 23.12.26a85 version held different values; first-appearance dates are not exposed by the API) — automated features, not a classification or published period; ZTF18acniupn at 10.6" is a neighbour'
   - 'VizieR all-catalogue cone, 10" — 15 positional catalogues (2MASS, Gaia, PS1, TIC...), none variable-star'
   result: 'No published period and no variable-star classification in VSX/SIMBAD/VizieR. Gaia DR4 flags the source VARIABLE with an automated ECL label (no period, no EB solution) — prior evidence disclosed; the claim is scoped to the period and light-curve characterization. The only prior designations are the all-sky crossmatch set (Gaia DR3, TIC 1952907881, PS1, 2MASS).'
 
@@ -171,7 +171,7 @@ reported_to: "AAVSO VSX (submitted 2026-12-13 as ZTF J211151.04+324408.5, pendin
 
 ## Confidence
 
-That the star varies periodically at P_b with the stated amplitude: high — computed (two independent out-of-sample predictions, each above all 500 random-period controls; g-band confirmation; split-half; PDM; blend gate). That the period is unpublished: high — VSX returns nothing within 60" and no catalogue publishes a period; however, Gaia DR4 flags the source VARIABLE with an automated ECL classification (no period), so the variability itself is DR4 prior and the claim is scoped to the period and light-curve characterization. The main residual risk is an obscure publication not indexed by the checked services. That P_b rather than P_a is the true period: moderate — both bands' fine peaks and both blind tests prefer P_b, but the two differ by one sidereal day in frequency and only the DR24 epochs (76 points) break the tie; more data at shifted sampling would settle it. The classification (ellipsoidal vs spotted): low, a judgment call.
+That the star varies periodically at P_b with the stated amplitude: high — computed (two independent out-of-sample predictions, each above all 500 random-period controls; g-band confirmation; split-half; PDM; blend gate). That the period is unpublished: high — VSX returns nothing within 60" and no catalogue publishes a period (ALeRCE’s automated feature pipeline carries estimates near both comb members, availability dates unknown, so no priority claim is made); however, Gaia DR4 flags the source VARIABLE with an automated ECL classification (no period), so the variability itself is DR4 prior and the claim is scoped to the period and light-curve characterization. The main residual risk is an obscure publication not indexed by the checked services. That P_b rather than P_a is the true period: moderate — both bands' fine peaks and both blind tests prefer P_b, but the two differ by one sidereal day in frequency and only the DR24 epochs (76 points) break the tie; more data at shifted sampling would settle it. The classification (ellipsoidal vs spotted): low, a judgment call.
 
 ## Left out
 
@@ -215,3 +215,13 @@ ZTF DR23/DR24 bulk light curves: `https://irsa.ipac.caltech.edu/data/ZTF/lc_dr23
   star; ZTF18acniupn, listed before, is a 10.6 arcsec neighbour). A matching VSX
   correction follows (corrected epochs, DR4 prior disclosed, half-period possibility
   noted).
+- 2026-12-15 (second follow-up): the ALeRCE disclosure was completed. The object
+  record (ZTF22abknpds, this star) carries no classification, but the /features
+  endpoint holds automated pipeline period estimates near both comb members
+  (version 27.5.6: Period_band 0.144129 d, Multiband_period 0.168447 d; an older
+  23.12.26a85 version held different values; first-appearance dates are not
+  exposed by the API). These are internal pipeline features, not a published
+  classification or period, and no priority claim is made — the identifiers
+  line, catalogs row, known_check and the unpublished-period confidence clause
+  now state this. The VSX correction note was updated to match (and now presents
+  3.46 h as the observed brightness cycle, not a confirmed orbital period).
