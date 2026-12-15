@@ -1,8 +1,8 @@
 ---
 id: ztf-j194050-cygnus-x-eclipsing-binary
 name: ZTF J194050.27+321351.7
-short_description: "Uncatalogued eclipsing binary in Cygnus X: 0.34/0.28-mag eclipses, blind-confirmed on never-seen 2024-25 ZTF data"
-claim: Candidate discovery of ZTF J194050.27+321351.7, an uncatalogued eclipsing binary with orbital period 3.11583 d showing two minima (primary 0.338 mag, secondary 0.283 mag in r), found as one of two survivors of the pre-registered BLS eclipse search of ZTF field 686 (244,910 stars searched, 906 gate passers, 87 hold-out passers, 21 blind-DR24 passers, 19 of which were killed by event-level forensics), with the frozen box model predicting 60 never-seen 2024-25 epochs and g-band dimming at the eclipse epochs.
+short_description: "Candidate eclipsing binary (P = 3.116 d) in Cygnus X: 0.34/0.28-mag eclipses; Gaia DR4: variable, unclassified"
+claim: Candidate discovery of ZTF J194050.27+321351.7 as an eclipsing binary with a proposed orbital period 3.11583 d showing two minima (primary 0.338 mag, secondary 0.283 mag in r), not previously cataloged as an eclipsing binary in the catalogs checked (Gaia DR4 flags the source VARIABLE but assigns no class or period), found as one of two survivors of the pre-registered BLS eclipse search of ZTF field 686 (244,910 stars searched, 906 gate passers, 87 hold-out passers, 21 blind-DR24 passers, 19 of which were killed by event-level forensics), with the frozen box model predicting 60 never-seen 2024-25 epochs and g-band dimming at the eclipse epochs.
 claim_type: new discovery
 status: candidate
 kind: eclipsing-binary-candidate
@@ -42,7 +42,7 @@ summary_rows:
   dim: "19 + 21 minima observed; median per-night depths, r band"
 - label: blind test
   value: "hold-out R² 0.589 · DR24 R² 0.271"
-  dim: "DR24 = 60 never-seen 2024-25 epochs, frozen sha256'd model, inbox branch, in-box depth 9.0 sigma"
+  dim: "DR24 = 60 never-seen 2024-25 epochs, frozen sha256'd model; pass via the pre-registered in-box depth criterion (9.0 sigma from 5 in-box epochs), since R2 0.271 < strongest random control 0.335"
 - label: event forensics
   value: "43/50 in-box epochs dip (0.86)"
   dim: "40 distinct nights; g band dims at the dips (median 1.9σ) and is quiet at control epochs"
@@ -145,7 +145,7 @@ reported_to: "not yet"
 - Minima depths (r, per-night medians): primary 0.338 mag, secondary 0.283 mag; minima observed on 19 + 21 distinct nights.
 - Blind tests: hold-out R² = 0.589 (r2 branch); DR24 R² = 0.271 on 60 epochs (inbox branch), 5 of them in-box.
 - g band: 645 clean epochs; dips confirmed as above.
-- Gaia DR4 2033344827739154944 (probable counterpart of DR3 2033344823397622912; 4.9 mas apart in the DR3-DR4 crossmatch, delta-G 0.15), 0.11 arcsec from the ZTF position: G = 18.65, RUWE 2.92. It is the dominant source in the ZTF aperture (87.6% of the blended flux at 2.5 arcsec FWHM) and Gaia DR4 flags it VARIABLE (11 G epochs spanning 0.273 mag, unclassified). Its single Gaia epoch that falls in the primary-eclipse window is +0.145 mag fainter (13 sigma) — independent support for the eclipse at the published ephemeris. The bright neighbour 4.61 arcsec away (G = 18.28) contributes only ~0.01% of the aperture flux (its complete disappearance would produce no measurable dip) and shows no dimming at this ephemeris in Gaia data — the neighbour-contamination hypothesis is excluded.
+- Gaia DR4 2033344827739154944 (probable counterpart of DR3 2033344823397622912; 4.9 mas apart in the DR3-DR4 crossmatch, delta-G 0.15), 0.11 arcsec from the ZTF position: G = 18.65, RUWE 2.92. It is the dominant source in the ZTF aperture (87.6% of the blended flux at 2.5 arcsec FWHM) and Gaia DR4 flags it VARIABLE (11 G epochs spanning 0.273 mag, unclassified). Its single Gaia epoch inside the eclipse test window is +0.145 mag fainter (13 sigma); it falls 1.9 h from the predicted primary minimum — outside the physical eclipse window (half-width 0.94 h) but inside the pre-registered padded window (2.4 h, period-drift + light-time budget frozen before fetching) — so it is suggestive of the eclipse, not a confirmed catch. The bright neighbour 4.61 arcsec away (G = 18.28) contributes only ~0.01% of the aperture flux (its complete disappearance would produce no measurable dip) and shows no dimming at this ephemeris in Gaia data — the neighbour-contamination hypothesis is excluded.
 
 ## Inferred
 
@@ -155,7 +155,7 @@ reported_to: "not yet"
 
 ## Confidence
 
-That the object shows two recurring minima at P_orb = 3.11583 d in both r and g: **high** — computed (frozen-model blind prediction on never-seen 2024-25 data above all 500 random controls; 43/50 in-box epoch dip fraction across 40 nights; g-band confirmation at dips with quiet controls; margins: the DR24 R2 = 0.271 does not beat the strongest random-period control (max 0.335 over 500), so the pass rests on the pre-registered in-box branch — 5 in-box epochs at 9.0 sigma — and on the independent Gaia epoch catch). That the period and eclipsing classification are unpublished: **high** — a judgment based on empty VSX/SIMBAD/Gaia-vari/ALeRCE/VizieR-cone checks; the residual risk is an obscure publication not indexed by these services. That P_orb is 2 × P_ref rather than P_ref: **high** — the dip phases form two antipodal clusters at the 2P fold; a single-minimum system would show one. The subtype (EW vs EA): **low**, a judgment call pending spectroscopy.
+That the object shows two recurring minima at P_orb = 3.11583 d in both r and g: **high** — computed (frozen-model blind prediction on never-seen 2024-25 data passing the pre-registered in-window depth criterion: 5 in-box epochs at 9.0 sigma, while the DR24 R2 = 0.271 does not beat the strongest random-period control (max 0.335 over 500) — the depth criterion, not the R2-vs-controls comparison, is what the pass rests on; 43/50 in-box epoch dip fraction across 40 nights; g-band confirmation at dips with quiet controls; plus a suggestive, not decisive, Gaia epoch near minimum (see Measured)). That the period and eclipsing classification are unpublished: **high** — a judgment based on empty VSX/SIMBAD/Gaia-vari/ALeRCE/VizieR-cone checks; the residual risk is an obscure publication not indexed by these services. That P_orb is 2 × P_ref rather than P_ref: **high** — the dip phases form two antipodal clusters at the 2P fold; a single-minimum system would show one. The subtype (EW vs EA): **low**, a judgment call pending spectroscopy.
 
 ## Left out
 
@@ -177,3 +177,4 @@ That the object shows two recurring minima at P_orb = 3.11583 d in both r and g:
 ## Corrections
 
 - 2026-12-15: re-verification against Gaia DR4 (vari_summary, vari_classifier_result, dr3_neighbourhood) corrected this entry: the 0.11 arcsec counterpart is flagged VARIABLE in DR4 (unclassified, no period — the earlier check missed it because the DR4 classifier query had failed), and it carries a new DR4 source id (2033344827739154944). known_check and the Gaia bullets were rewritten; the claim is now scoped to the period + eclipsing classification (the bare variability is DR4 prior). Also documented: the DR24 R2 margin vs the 500-control maximum (0.271 vs 0.335; the pass criterion is the in-box depth at 9 sigma), verified under additional random seeds.
+- 2026-12-15 (follow-up): wording tightened. The headline and claim now read "candidate eclipsing binary with a proposed orbital period" and distinguish the Gaia DR4 prior (flagged VARIABLE, unclassified) from the proposed eclipsing classification; the DR24 blind test is described as passing the pre-registered in-window depth criterion (9.0 sigma from 5 in-box epochs), not the R2-vs-controls comparison; and the single Gaia epoch near minimum is labelled suggestive — it sits 1.9 h from the predicted minimum, outside the physical eclipse window (0.94 h half-width) but inside the pre-registered drift-padded window (2.4 h) — rather than an independent eclipse detection.
